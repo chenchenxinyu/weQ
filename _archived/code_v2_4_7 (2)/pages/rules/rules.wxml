@@ -1,0 +1,144 @@
+<view class="page">
+  <view class="header">
+    <view class="back-btn" bindtap="onBack">
+      <image class="back-icon" src="/image/06eb08024b1cafdaa956fa582a71d6be.png" />
+      <text>返回</text>
+    </view>
+    <text class="title">积分细则</text>
+    <view class="placeholder"></view>
+  </view>
+
+  <scroll-view scroll-y class="content">
+    <view class="section">
+      <view class="section-title">📖 关于积分</view>
+      <view class="section-content">
+        <text>积分是柒客空间的专属积分，可通过参与社群活动获得，用于兑换礼品和享受福利。</text>
+      </view>
+    </view>
+
+    <view class="section">
+      <view class="section-title">🏅 柒客胸章等级</view>
+      <view class="levels">
+        <view class="level-item {{currentLevel >= 1 ? 'active' : ''}}">
+          <view class="level-icon">🌱</view>
+          <view class="level-info">
+            <text class="level-name">柒客欢迎卡</text>
+            <text class="level-require">注册并完善信息获得</text>
+          </view>
+          <view class="level-status">{{currentLevel >= 1 ? '✓' : '0分'}}</view>
+        </view>
+        <view class="level-item {{currentLevel >= 2 ? 'active' : ''}}">
+          <view class="level-icon">⭐</view>
+          <view class="level-info">
+            <text class="level-name">青铜柒客</text>
+            <text class="level-require">累计7积分解锁</text>
+          </view>
+          <view class="level-status">{{currentLevel >= 2 ? '✓' : (points >= 7 ? '可解锁' : '7分')}}</view>
+        </view>
+        <view class="level-item {{currentLevel >= 3 ? 'active' : ''}}">
+          <view class="level-icon">🥈</view>
+          <view class="level-info">
+            <text class="level-name">白银柒客</text>
+            <text class="level-require">累计27积分解锁</text>
+          </view>
+          <view class="level-status">{{currentLevel >= 3 ? '✓' : (points >= 27 ? '可解锁' : '27分')}}</view>
+        </view>
+        <view class="level-item {{currentLevel >= 4 ? 'active' : ''}}">
+          <view class="level-icon">🥇</view>
+          <view class="level-info">
+            <text class="level-name">黄金柒客</text>
+            <text class="level-require">累计77积分解锁</text>
+          </view>
+          <view class="level-status">{{currentLevel >= 4 ? '✓' : (points >= 77 ? '可解锁' : '77分')}}</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="section">
+      <view class="section-title">💰 获得积分</view>
+      <view class="rules-list">
+        <view class="rule-item">
+          <view class="rule-left">
+            <text class="rule-name">注册完善信息</text>
+            <text class="rule-desc">完成注册并完善个人资料</text>
+          </view>
+          <text class="rule-points plus">+1分</text>
+        </view>
+        <view class="rule-item">
+          <view class="rule-left">
+            <text class="rule-name">党员认证</text>
+            <text class="rule-desc">上传党员证明图片</text>
+          </view>
+          <text class="rule-points plus">+5分</text>
+        </view>
+        <view class="rule-item">
+          <view class="rule-left">
+            <text class="rule-name">日记替代缴费</text>
+            <text class="rule-desc">每月提交一篇日记</text>
+          </view>
+          <text class="rule-points plus">+50分</text>
+        </view>
+        <view class="rule-item">
+          <view class="rule-left">
+            <text class="rule-name">志愿者解答</text>
+            <text class="rule-desc">帮助解答社群成员问题</text>
+          </view>
+          <text class="rule-points plus">+2分/次</text>
+        </view>
+        <view class="rule-item">
+          <view class="rule-left">
+            <text class="rule-name">举报监督</text>
+            <text class="rule-desc">举报违规内容经核实有效</text>
+          </view>
+          <text class="rule-points plus">+1分</text>
+        </view>
+        <view class="rule-item">
+          <view class="rule-left">
+            <text class="rule-name">推荐日记</text>
+            <text class="rule-desc">推荐好友使用日记替代缴费</text>
+          </view>
+          <text class="rule-points plus">+50分</text>
+        </view>
+        <view class="rule-item">
+          <view class="rule-left">
+            <text class="rule-name">月活跃奖励</text>
+            <text class="rule-desc">每月活跃用户额外奖励</text>
+          </view>
+          <text class="rule-points plus">+120分</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="section">
+      <view class="section-title">💸 消耗积分</view>
+      <view class="rules-list">
+        <view class="rule-item">
+          <view class="rule-left">
+            <text class="rule-name">向社群提问</text>
+            <text class="rule-desc">在社群港湾发布求助</text>
+          </view>
+          <text class="rule-points minus">-1分</text>
+        </view>
+        <view class="rule-item">
+          <view class="rule-left">
+            <text class="rule-name">积分商城兑换</text>
+            <text class="rule-desc">兑换商品消耗对应积分</text>
+          </view>
+          <text class="rule-points minus">详见商品</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="section">
+      <view class="section-title">⚠️ 注意事项</view>
+      <view class="section-content">
+        <view class="tip-item">• 积分永久有效，不会过期</view>
+        <view class="tip-item">• 恶意刷分将被冻结账号</view>
+        <view class="tip-item">• 积分兑换后不支持退款</view>
+        <view class="tip-item">• 柒客空间保留最终解释权</view>
+      </view>
+    </view>
+
+    <view class="footer-spacer"></view>
+  </scroll-view>
+</view>

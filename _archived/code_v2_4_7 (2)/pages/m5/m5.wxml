@@ -1,0 +1,98 @@
+<view class="codefun_-flex-col codefun_-justify-start page">
+  <view class="scroll-container">
+    <view class="codefun_-flex-col section">
+      <view class="codefun_-flex-col">
+        <view
+          class="codefun_-flex-row codefun_-justify-center codefun_-items-center codefun_-self-stretch codefun_-relative section_2"
+        >
+          <view class="codefun_-flex-row codefun_-items-center pos" bindtap="onClickBack">
+            <image class="codefun_-shrink-0 image" src="/image/06eb08024b1cafdaa956fa582a71d6be.png" />
+            <text class="codefun_-ml-4 font text">返回</text>
+          </view>
+          <text class="font text_2">关于我们</text>
+        </view>
+        <view
+          class="codefun_-flex-col codefun_-justify-start codefun_-items-center codefun_-self-center codefun_-relative section_3 mt-23"
+        >
+          <image class="codefun_-shrink-0 image_2" src="/image/logo.png" />
+          <view class="codefun_-shrink-0 section_4 pos_2"></view>
+        </view>
+      </view>
+      <view class="codefun_-flex-col codefun_-items-center group">
+        <text class="text_3">七钛空间</text>
+        <text class="codefun_-mt-12 text_4">SEVEN TITANIUM SPACE</text>
+      </view>
+      <view class="codefun_-flex-col group_2">
+        <view class="codefun_-flex-col section_5">
+          <view class="codefun_-shrink-0 codefun_-self-stretch divider"></view>
+          <text class="codefun_-self-start font_2 text_5 text_6">我们的愿景</text>
+          <text class="codefun_-self-center text_7">无论未来如何变化，初心也终将胜过喧嚣，与真正的自己相遇。</text>
+        </view>
+        <view class="codefun_-flex-col section_6">
+          <text class="codefun_-self-start font_2 text_5 text_8">我们是谁</text>
+          <text class="codefun_-self-stretch font_3 text_9 mt-13">
+            七钛空间专注广大普通非名校一代大学生价值成长，互助同行，彼此成就。起源于复旦，希望构建一个温馨和谐的小江湖。
+          </text>
+        </view>
+        <view class="codefun_-flex-col section_7">
+          <view class="codefun_-shrink-0 codefun_-self-stretch divider_2"></view>
+          <text class="codefun_-self-start font_2 text_5 text_10">我们相信</text>
+          <view class="codefun_-flex-col codefun_-self-start group_3">
+            <view class="codefun_-flex-row group_4">
+              <text class="codefun_-shrink-0 codefun_-self-start font text_11">🌱</text>
+              <text class="codefun_-flex-1 font_3 ml-15">不是所有人都擅长考试，不是只有成绩好才有出路。</text>
+            </view>
+            <view class="codefun_-flex-row group_5 mt-13">
+              <text class="codefun_-shrink-0 codefun_-self-start font text_12">🌸</text>
+              <text class="codefun_-flex-1 font_3 ml-16">
+                不看学历背景经历，每个人的花期不同，热情、特长、坚持才是未来弥足珍贵的元素。
+              </text>
+            </view>
+            <view class="codefun_-flex-row group_6 mt-13">
+              <text class="codefun_-shrink-0 codefun_-self-start font text_13">❌</text>
+              <text class="codefun_-flex-1 font_3 ml-7">
+                厌恶卖课，个人成长不能靠标准化课程实现，思想和自身的体验、感受最重要。
+              </text>
+            </view>
+          </view>
+          <view class="codefun_-flex-row codefun_-self-start group_7">
+            <text class="font">🎯</text>
+            <text class="codefun_-self-center font_3 text_14 ml-17">目标助力十万大学生找到局部增长点。</text>
+          </view>
+        </view>
+        <view class="codefun_-flex-col codefun_-justify-start codefun_-relative group_8">
+          <view class="codefun_-flex-col section_11">
+            <text class="codefun_-self-start font_2 text_5 text_16">联系我们</text>
+            <view
+              class="codefun_-mt-16 codefun_-flex-row codefun_-justify-between codefun_-items-center codefun_-self-stretch section_12"
+            >
+              <view class="codefun_-flex-row">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper">
+                  <text class="text_18">✉️</text>
+                </view>
+                <view class="codefun_-flex-col codefun_-items-start ml-13">
+                  <text class="font_4 text_17">邮件联系</text>
+                  <text class="codefun_-mt-12 text_19">rougeterrasse@163.com</text>
+                </view>
+              </view>
+              <image class="image_5" src="/image/861534eaeb59e11c126d1eba4e7afca1.png" />
+            </view>
+          </view>
+        </view>
+      </view>
+      <view class="codefun_-flex-row codefun_-justify-center codefun_-items-end group_11">
+        <view class="section_13"></view>
+        <text class="codefun_-ml-10 font_2 text_20">七钛空间 · 2026</text>
+        <view class="codefun_-ml-10 section_13"></view>
+      </view>
+    </view>
+  </view>
+  <tabbar
+    currentTab="{{currentTab}}"
+    showPopup="{{showPopup}}"
+    currentDate="{{currentDate}}"
+    bind:switchTab="switchTab"
+    bind:showPopup="showPopup"
+    bind:hidePopup="hidePopup"
+  />
+</view>

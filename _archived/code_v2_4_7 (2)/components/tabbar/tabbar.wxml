@@ -1,0 +1,59 @@
+<view class="tabbar">
+  <view class="tab-item {{currentTab === 'home' ? 'active' : ''}}" bindtap="switchTab" data-tab="home">
+    <image class="tab-icon" src="/image/2ca96f8636dbe1413a545e2257e33dd0.png" />
+    <text class="tab-text">首页</text>
+  </view>
+  <view class="tab-center" bindtap="showPopup">
+    <view class="tab-center-btn">
+      <image class="tab-center-icon" src="/image/41d3960d6103f45cdfaec8d6bec00862.png" />
+    </view>
+  </view>
+  <view class="tab-item {{currentTab === 'me' ? 'active' : ''}}" bindtap="switchTab" data-tab="me">
+    <image class="tab-icon" src="/image/781f68e4db404a5f666e2ddea406560e.png" />
+    <text class="tab-text">我的</text>
+  </view>
+</view>
+
+<view class="popup-mask {{showPopup ? 'show' : ''}}" bindtap="hidePopup"></view>
+<view class="popup {{showPopup ? 'show' : ''}}">
+  <view class="popup-content">
+    <view class="popup-header">
+      <view class="popup-avatar">
+        <image wx:if="{{localUserAvatarUrl}}" class="popup-avatar-image" src="{{localUserAvatarUrl}}" mode="aspectFill" />
+        <text wx:else class="popup-avatar-text">{{localUserAvatar}}</text>
+      </view>
+      <view class="popup-info">
+        <text class="popup-name">{{localFlowerName}}</text>
+        <text class="popup-date">{{currentDate}}</text>
+      </view>
+      <view class="popup-close" bindtap="hidePopup">
+        <text class="popup-close-text">✕</text>
+      </view>
+    </view>
+    <view class="popup-body">
+      <view class="encourage-section">
+        <view class="section-title">
+          <text class="section-dot"></text>
+          <text class="section-text">今日鼓励</text>
+        </view>
+        <view class="encourage-card">
+          <text class="encourage-text">不要因为走得太远，而忘了自己为什么出发。慢下来，感受此刻的力量。</text>
+          <text class="encourage-icon">💪</text>
+        </view>
+      </view>
+      <view class="maoxuan-section">
+        <view class="section-title">
+          <text class="section-dot maoxuan"></text>
+          <text class="section-text">每日毛选</text>
+        </view>
+        <view class="maoxuan-card">
+          <text class="maoxuan-text">星星之火，可以燎原。</text>
+          <view class="maoxuan-footer">
+            <text class="maoxuan-author">— 毛泽东 · 《星星之火，可以燎原》1930年</text>
+            <text class="maoxuan-icon">💬</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

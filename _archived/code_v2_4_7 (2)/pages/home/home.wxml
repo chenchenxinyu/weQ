@@ -1,0 +1,94 @@
+<view class="codefun_-flex-col codefun_-justify-start page">
+  <view class="scroll-container">
+    <view class="codefun_-flex-col section">
+      <view class="codefun_-flex-row codefun_-justify-between codefun_-items-center group">
+        <text class="text">你好，柒客 👋</text>
+        <view class="codefun_-flex-row">
+          <view class="bell-btn" bindtap="onGoMessages">
+            <text class="bell-icon-text">🔔</text>
+            <view wx:if="{{unreadCount > 0}}" class="bell-badge">{{unreadCount > 99 ? '99+' : unreadCount}}</view>
+          </view>
+        </view>
+      </view>
+      <view class="codefun_-flex-col codefun_-items-start group_2">
+        <text class="font text_2">人间烟火，岁岁安澜
+        风遇山止，心向港湾</text>
+        <!-- <text class="font text_3 mt-13">风遇山止，心向港湾</text> -->
+      </view>
+      <view class="codefun_-flex-col view">
+        <view class="codefun_-flex-col codefun_-justify-start section_2">
+          <view class="codefun_-flex-col codefun_-items-start codefun_-relative section_3">
+            <text class="font_2 text_4">四月精选活动</text>
+            <text class="font_3 text_5">与志同道合的人相遇</text>
+            <image class="image_3 pos" src="/image/2d0a325ec89b76a6dbc32a967b4450b4.png" />
+          </view>
+        </view>
+        <view class="codefun_-flex-row codefun_-items-center button-container codefun_-mt-18">
+          <view class="button-item" bindtap="onClickF1">
+            <view class="button-icon-box section_5">
+              <text class="button-icon">🏠</text>
+            </view>
+            <text class="button-text">港湾</text>
+          </view>
+          <view class="button-item" bindtap="onClickF2">
+            <view class="button-icon-box section_6">
+              <text class="button-icon">💼</text>
+            </view>
+            <text class="button-text">实习</text>
+          </view>
+          <view class="button-item" bindtap="onClickF3">
+            <view class="button-icon-box section_7">
+              <text class="button-icon">📚</text>
+            </view>
+            <text class="button-text">知识库</text>
+          </view>
+          <view class="button-item" bindtap="onClickF4">
+            <view class="button-icon-box section_8">
+              <text class="button-icon">⭐</text>
+            </view>
+            <text class="button-text">积分</text>
+          </view>
+        </view>
+      </view>
+      <view class="codefun_-flex-col codefun_-items-start view_2">
+        <text class="font_2">精选活动</text>
+        <view class="section_13 codefun_-mt-8"></view>
+      </view>
+      <view class="codefun_-flex-col group_6">
+        <view class="codefun_-flex-col codefun_-items-center section_14">
+          <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper">
+            <text class="font_5">🪄</text>
+          </view>
+          <text class="font_6 text_10 codefun_-mt-18">精彩活动即将登场</text>
+          <text class="font_7 text_11 codefun_-mt-18">七钛线下活动正在筹备中，敬请期待</text>
+          <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_2 codefun_-mt-18">
+            <text class="font_3 text_12">暂未开放</text>
+          </view>
+        </view>
+        <view class="codefun_-flex-col codefun_-items-start codefun_-relative group_7">
+          <text class="font_2">社群动态</text>
+          <view class="section_18"></view>
+        </view>
+        <view class="codefun_-flex-col codefun_-items-center section_14">
+          <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_3">
+            <text class="font_5">💬</text>
+          </view>
+          <text class="font_6 text_15 codefun_-mt-18">社群动态正在建设中</text>
+          <text class="font_7 text_16 codefun_-mt-18">柒客们的故事与分享，即将与你相遇</text>
+          <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_4 codefun_-mt-18">
+            <text class="font_3 text_17">暂未开放</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <tabbar
+    currentTab="{{currentTab}}"
+    showPopup="{{showPopup}}"
+    currentDate="{{currentDate}}"
+    bind:switchTab="switchTab"
+    bind:showPopup="showPopup"
+    bind:hidePopup="hidePopup"
+  />
+</view>

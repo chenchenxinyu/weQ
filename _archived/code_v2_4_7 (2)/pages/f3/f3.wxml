@@ -1,0 +1,128 @@
+<view class="codefun_-flex-col codefun_-justify-start page">
+  <view class="scroll-container">
+    <view class="codefun_-flex-col section">
+      <view class="codefun_-flex-row codefun_-justify-center codefun_-items-center codefun_-relative section_2">
+        <view class="codefun_-flex-row codefun_-items-center pos" bindtap="onClickBack">
+          <image class="codefun_-shrink-0 image" src="/image/06eb08024b1cafdaa956fa582a71d6be.png" />
+          <text class="codefun_-ml-4 font text">返回</text>
+        </view>
+        <text class="font text_2">知识库</text>
+      </view>
+      <view class="codefun_-mt-20 codefun_-flex-col group">
+        <view class="codefun_-flex-col group_2">
+          <view class="codefun_-flex-col codefun_-justify-start section_3">
+            <view class="codefun_-flex-col section_4">
+              <text class="codefun_-self-start text_3">📚</text>
+              <text class="codefun_-self-start text_4">七钛空间官方知识库</text>
+              <text class="codefun_-self-stretch font_2 text_5">
+                长期原创撰写，包含思维扩展、高质量信息汇总、实习技巧、商业逻辑等大学生受用的内容。
+              </text>
+              <view class="codefun_-flex-col codefun_-justify-start codefun_-self-start text-wrapper">
+                <text class="font_3 text_6">💡 推荐桌面端打开，体验更佳</text>
+              </view>
+            </view>
+          </view>
+          <view class="codefun_-mt-22 codefun_-flex-col">
+            <view class="codefun_-flex-col section_5">
+              <text class="codefun_-self-start font_4 text_7">访问信息</text>
+              <view class="codefun_-flex-row codefun_-items-center codefun_-self-stretch group_3">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_2">
+                  <text class="font">🌐</text>
+                </view>
+                <view class="codefun_-flex-col codefun_-items-start ml-13 flex-1">
+                  <text class="font_4 text_8">知识库链接</text>
+                  <view class="codefun_-flex-row codefun_-items-center codefun_-self-stretch mt-10" bindtap="onCopyLink">
+                    <text class="knowledge-link">点击复制链接</text>
+                  </view>
+                </view>
+              </view>
+              <view class="codefun_-flex-row codefun_-items-center codefun_-self-stretch group_4">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_3">
+                  <text class="font">🔑</text>
+                </view>
+                <view class="codefun_-flex-col ml-13 flex-1">
+                  <text class="codefun_-self-start font_4 text_10">访问密码</text>
+                  <view class="codefun_-flex-row codefun_-items-center codefun_-self-stretch mt-11" bindtap="onCopyPassword">
+                    <text class="text_11 password-text">7tispace</text>
+                    <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center codefun_-shrink-0 text-wrapper_4 ml-5">
+                      <text class="font_3 text_12">复制</text>
+                    </view>
+                  </view>
+                </view>
+              </view>
+            </view>
+            <view class="codefun_-mt-16 codefun_-flex-col codefun_-justify-center section_6" bindtap="onGoToKnowledge">
+              <text class="text_13">一键复制并打开飞书</text>
+            </view>
+          </view>
+        </view>
+        <view class="codefun_-flex-col mt-25">
+          <text class="codefun_-self-start font_4 text_14">知识库包含内容</text>
+          <view class="codefun_-mt-16 codefun_-flex-col codefun_-self-stretch">
+            <view class="codefun_-flex-col list">
+              <view class="codefun_-flex-row codefun_-items-center list-item">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_5">
+                  <text class="font_6">🧠</text>
+                </view>
+                <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                  <text class="font_5 text_15">思维扩展</text>
+                  <text class="font_3 text_16 mt-7">打破固有认知框架，用不同的思维角度看问题</text>
+                </view>
+              </view>
+              <view class="codefun_-flex-row codefun_-items-center list-item">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_5">
+                  <text class="font_6">📊</text>
+                </view>
+                <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                  <text class="font_5 text_15">高质量信息汇总</text>
+                  <text class="font_3 text_16 mt-7">精选有价值的行业资讯、深度报告与观点内容</text>
+                </view>
+              </view>
+              <view class="codefun_-flex-row codefun_-items-center list-item">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_5">
+                  <text class="font_6">💼</text>
+                </view>
+                <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                  <text class="font_5 text_15">实习技巧</text>
+                  <text class="font_3 text_16 mt-7">从简历到面试，从入职到转正的实战经验整理</text>
+                </view>
+              </view>
+              <view class="codefun_-flex-row codefun_-items-center list-item">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_5">
+                  <text class="font_6">📈</text>
+                </view>
+                <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                  <text class="font_5 text_15">商业逻辑</text>
+                  <text class="font_3 text_16 mt-7">理解商业运转的底层逻辑，培养商业敏感度</text>
+                </view>
+              </view>
+              <view class="codefun_-flex-row codefun_-items-center list-item">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_5">
+                  <text class="font_6">✅</text>
+                </view>
+                <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                  <text class="font_5 text_15">大学生受用</text>
+                  <text class="font_3 text_16 mt-7">专为在校生量身整理，贴近你当前所处的阶段</text>
+                </view>
+              </view>
+            </view>
+            <view class="codefun_-flex-row codefun_-self-stretch section_10">
+              <text class="codefun_-shrink-0 codefun_-self-start font_2 text_25">✦</text>
+              <text class="codefun_-flex-1 codefun_-self-center font_3 text_24 ml-9">
+                知识库内容为长期原创撰写，持续更新中。欢迎在共创空间中提交你希望看到的内容方向。
+              </text>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+  <tabbar
+    currentTab="{{currentTab}}"
+    showPopup="{{showPopup}}"
+    currentDate="{{currentDate}}"
+    bind:switchTab="switchTab"
+    bind:showPopup="showPopup"
+    bind:hidePopup="hidePopup"
+  />
+</view>

@@ -1,0 +1,92 @@
+<view class="codefun_-flex-col page">
+  <view class="scroll-container">
+    <view class="divider"></view>
+    <view class="codefun_-flex-col group">
+      <view class="codefun_-flex-col">
+        <view class="codefun_-flex-row codefun_-justify-between codefun_-items-center group_2">
+          <view class="codefun_-flex-row codefun_-items-center">
+            <image class="codefun_-shrink-0 image" src="/image/14bf0c32a35c0d310d53aaa92ef2febe.png" />
+            <text class="font text codefun_-ml-6" bind:tap="onClick">返回</text>
+          </view>
+          <text class="font text_2">14 / 14</text>
+        </view>
+        <view class="codefun_-flex-row divider_2">
+          <view class="section"></view><view class="section ml-5"></view><view class="section ml-5"></view>
+          <view class="section ml-5"></view><view class="section ml-5"></view><view class="section ml-5"></view>
+          <view class="section ml-5"></view><view class="section ml-5"></view><view class="section ml-5"></view>
+          <view class="section ml-5"></view><view class="section ml-5"></view><view class="section ml-5"></view>
+          <view class="section ml-5"></view><view class="section view ml-5"></view>
+        </view>
+      </view>
+      <view class="codefun_-flex-col codefun_-items-start group_3">
+        <text class="text_3">联系方式</text>
+        <text class="text_4 codefun_-mt-20">邮箱</text>
+        <text class="font text_5 codefun_-mt-20">务必填写有效常用邮箱，后续的结果通知与实习推送都将通过该邮箱哦</text>
+      </view>
+      <view class="codefun_-flex-col codefun_-justify-start codefun_-items-start text-wrapper">
+        <input
+          class="input"
+          type="text"
+          placeholder="请输入你的邮箱地址"
+          value="{{email}}"
+          bindinput="onEmailInput"
+          bindblur="onEmailBlur"
+        />
+        <text class="hint">示例：example@mail.com</text>
+      </view>
+      <view class="codefun_-flex-col codefun_-items-start group_4">
+        <text class="text_4">设置登录密码</text>
+        <text class="font text_5 codefun_-mt-20">请设置你的登录密码（至少6位）</text>
+      </view>
+      <view class="codefun_-flex-col codefun_-justify-start codefun_-items-start text-wrapper">
+        <text class="label">登录密码</text>
+        <view class="input-row">
+          <input
+            class="input"
+            type="{{showPassword ? 'text' : 'password'}}"
+            placeholder="请设置登录密码"
+            value="{{password}}"
+            bindinput="onPasswordInput"
+          />
+          <text class="eye-icon" bindtap="togglePassword">{{showPassword ? '👁️' : '👁️‍🗨️'}}</text>
+        </view>
+        <view class="strength-bar" wx:if="{{password}}">
+          <view class="strength-item {{passwordStrength >= 1 ? 'active' : ''}}"></view>
+          <view class="strength-item {{passwordStrength >= 2 ? 'active' : ''}}"></view>
+          <view class="strength-item {{passwordStrength >= 3 ? 'active' : ''}}"></view>
+        </view>
+        <text class="strength-text" wx:if="{{password}}">强度：{{passwordStrength <= 1 ? '弱' : passwordStrength == 2 ? '中' : '强'}}</text>
+      </view>
+      <view class="codefun_-flex-col codefun_-justify-start codefun_-items-start text-wrapper">
+        <text class="label">确认密码</text>
+        <view class="input-row">
+          <input
+            class="input"
+            type="{{showConfirmPassword ? 'text' : 'password'}}"
+            placeholder="请再次输入密码"
+            value="{{confirmPassword}}"
+            bindinput="onConfirmPasswordInput"
+          />
+          <text class="eye-icon" bindtap="toggleConfirmPassword">{{showConfirmPassword ? '👁️' : '👁️‍🗨️'}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_2 {{canSubmit ? 'active' : ''}}" bindtap="onClick_1">
+    <text class="text_7">{{isSubmitting ? '提交中...' : '提交申请 🎉'}}</text>
+  </view>
+
+  <view class="modal-mask" wx:if="{{showSuccessModal}}" bindtap="onCloseModal">
+    <view class="modal-content" catchtap="stopBubble">
+      <view class="modal-icon">🎊</view>
+      <view class="modal-title">恭喜你加入七钛空间这个小江湖</view>
+      <view class="modal-subtitle">成为柒客</view>
+      <view class="modal-id" wx:if="{{qikeId}}">
+        <text class="modal-id-label">你的柒客ID是：</text>
+        <text class="modal-id-value">{{qikeId}}</text>
+      </view>
+      <view class="modal-tip">🎉 3秒后自动进入主页</view>
+      <view class="modal-close" bindtap="onCloseModal">关闭</view>
+    </view>
+  </view>
+</view>

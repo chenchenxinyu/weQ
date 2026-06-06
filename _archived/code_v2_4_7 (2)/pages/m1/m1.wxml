@@ -1,0 +1,264 @@
+<view class="page">
+  <view class="scroll-container">
+    <view class="header">
+      <view class="header-left" bindtap="onClickBack">
+        <image class="back-icon" src="/image/06eb08024b1cafdaa956fa582a71d6be.png" />
+        <text class="back-text">返回</text>
+      </view>
+      <text class="header-title">七钛基金</text>
+      <view class="header-right"></view>
+    </view>
+
+    <view class="content">
+      <view class="section">
+        <view class="card member-status-card">
+          <view class="member-status-label">当前会员状态</view>
+          <view class="member-subtitle">会员费持续到</view>
+          <view class="member-date-row">
+            <text class="member-date">{{memberExpireDate}}</text>
+            <view class="member-badge {{isActive ? 'active' : 'inactive'}}">
+              {{isActive ? '有效会员' : '已过期'}}
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <view class="section">
+        <view class="card">
+          <view class="slogan-row">
+            <text class="slogan-dot">✦</text>
+            <text class="slogan-text">相比一块钱，我们更希望关注你的感受</text>
+          </view>
+          <view class="slogan-desc">七钛基金由会员自愿支持，每一分都用于社群建设，并定期公示。</view>
+        </view>
+      </view>
+
+      <view class="section">
+        <view class="section-title">选择缴纳方式</view>
+        <view class="card">
+          <view class="payment-item {{currentMonthPaid ? 'disabled' : 'selected'}}" bindtap="onSelectMonthly">
+            <view class="payment-left">
+              <view class="payment-icon">🌙</view>
+              <view class="payment-info">
+                <text class="payment-name">月费</text>
+                <text class="payment-desc">灵活按月缴纳，随时续费</text>
+              </view>
+            </view>
+            <view class="payment-price">
+              <text class="price-yuan">¥ 1</text>
+              <text class="price-unit">/ 月</text>
+            </view>
+            <view wx:if="{{currentMonthPaid}}" class="paid-tag">已缴</view>
+          </view>
+
+          <view class="payment-item {{isYearPaid ? 'disabled' : ''}}" bindtap="onSelectYearly">
+            <view class="payment-left">
+              <view class="payment-icon">✨</view>
+              <view class="payment-info">
+                <text class="payment-name">年费</text>
+                <text class="payment-desc">一次缴足全年，相当于月均5毛8</text>
+                <view class="payment-badge">最划算</view>
+              </view>
+            </view>
+            <view class="payment-price">
+              <text class="price-yuan">¥ 7</text>
+              <text class="price-unit">/ 年</text>
+            </view>
+            <view wx:if="{{isYearPaid}}" class="paid-tag">已缴</view>
+          </view>
+        </view>
+      </view>
+
+      <view class="section">
+        <view class="card">
+          <view class="diary-item {{currentMonthDiary ? 'diary-done' : ''}}" bindtap="onSelectDiary">
+            <view class="diary-left">
+              <text class="diary-icon">📝</text>
+              <view class="diary-info">
+                <view class="diary-name-row">
+                  <text class="diary-name">本月日记替代</text>
+                  <view wx:if="{{!canUseDiary}}" class="diary-badge-gray">已过期</view>
+                  <view wx:elif="{{currentMonthDiary}}" class="diary-badge-green">已提交</view>
+                  <view wx:else class="diary-badge">仅限当月</view>
+                </view>
+                <text class="diary-desc">用一段文字记录这个月的思考与感受，以此替代月费</text>
+                <view wx:if="{{!currentMonthDiary && canUseDiary}}" class="diary-warning">
+                  <text class="warning-icon">💡</text>
+                  <text class="warning-text">仅适用于当月（2026年4月），往月补缴需通过付费完成</text>
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <view class="section">
+        <view class="section-title">缴费记录</view>
+        <view class="card">
+          <view class="record-item" wx:for="{{paymentRecords}}" wx:key="month">
+            <view class="record-left">
+              <text class="record-month">{{item.month}}</text>
+              <text class="record-detail">{{item.type_text}}</text>
+            </view>
+            <view class="record-status {{item.status}}">
+              <text wx:if="{{item.status === 'paid'}}" class="status-icon-small">✓</text>
+              <text class="status-text">{{item.status_text}}</text>
+            </view>
+          </view>
+          <view wx:if="{{paymentRecords.length === 0}}" class="empty-records">
+            <text>暂无缴费记录</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="section">
+        <view class="section-title">社群支持</view>
+        <view class="card donation-card" bindtap="onDonation">
+          <view class="donation-row">
+            <view class="donation-left">
+              <text class="donation-icon">💛</text>
+              <view class="donation-info">
+                <text class="donation-name">社群捐赠</text>
+                <text class="donation-desc">如果你喜欢七钛空间，可以通过这里表达支持</text>
+              </view>
+            </view>
+            <image class="arrow-icon" src="/image/bd110927ef884e60855cc3a54b5e573e.png" />
+          </view>
+          <view class="donation-footer">
+            <text class="donation-footer-text">七钛基金将定期公示每笔捐赠用途 ✦</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="popup-overlay" wx:if="{{showPaymentPopup}}" bindtap="onClosePopup">
+    <view class="popup-content" catchtap="stopBubble">
+      <view class="popup-header">
+        <text class="popup-title">{{paymentPopupTitle}}</text>
+        <text class="popup-close" bindtap="onClosePopup">×</text>
+      </view>
+      <view class="popup-body">
+        <view class="popup-qike-id">
+          <text class="qike-id-label">柒客ID：</text>
+          <text class="qike-id-value">{{qikeId}}</text>
+          <text class="qike-id-reminder">（付款时请填写此ID）</text>
+        </view>
+        <view class="popup-price">
+          <text class="popup-price-yuan">¥</text>
+          <text class="popup-price-num">{{selectedPrice}}</text>
+        </view>
+        <view class="popup-desc">{{paymentPopupDesc}}</view>
+        
+        <view class="qr-code-section" bindtap="onPreviewQRCode">
+          <image class="qr-code-image" src="{{qrCodeImage}}" mode="aspectFit" />
+          <text class="qr-code-hint">点击放大查看，长按可保存</text>
+        </view>
+        
+        <button class="pay-btn active" bindtap="onCompletePayment">完成支付</button>
+      </view>
+    </view>
+  </view>
+
+  <view class="popup-overlay" wx:if="{{showThankPopup}}" bindtap="onCloseThankPopup">
+    <view class="thank-popup-content" catchtap="stopBubble">
+      <view class="thank-icon">🎉</view>
+      <view class="thank-title">感谢你的支持！</view>
+      <view class="thank-desc">你的每一分支持都会让七钛空间变得更好</view>
+      <view class="thank-hint">我们会在1-3个工作日内完成审核，请耐心等待</view>
+      <button class="thank-close-btn" bindtap="onCloseThankPopup">好的</button>
+    </view>
+  </view>
+
+  <view class="diary-popup-overlay" wx:if="{{showDiaryPopup}}" bindtap="onCloseDiaryPopup">
+    <view class="diary-popup-content" catchtap="stopBubble">
+      <view class="popup-header">
+        <text class="popup-title">{{currentMonth}} 日记替代</text>
+        <text class="popup-close" bindtap="onCloseDiaryPopup">×</text>
+      </view>
+      <view class="diary-popup-body">
+        <view class="diary-hint">
+          <text>记录你这个月的思考与感受</text>
+        </view>
+        <textarea
+          class="diary-textarea"
+          style="color: #1a1a1a; background-color: #fafafa;"
+          placeholder="请输入你这个月的日记..."
+          maxlength="500"
+          bindinput="onDiaryInput"
+          value="{{diaryContent}}"
+          adjust-position
+          cursor-spacing="30"
+          confirm-type="done"
+          selection-color="#1a1a1a"
+        ></textarea>
+        <view class="diary-count">
+          <text>{{diaryContent.length}}/500</text>
+        </view>
+        <button class="diary-submit-btn {{diaryContent.length > 0 ? 'active' : ''}}" bindtap="onSubmitDiary">提交日记</button>
+      </view>
+    </view>
+  </view>
+
+  <view class="donation-popup-overlay" wx:if="{{showDonationPopup}}" bindtap="onCloseDonationPopup">
+    <view class="donation-popup-content" catchtap="stopBubble">
+      <view class="popup-header">
+        <text class="popup-title">社群捐赠</text>
+        <text class="popup-close" bindtap="onCloseDonationPopup">×</text>
+      </view>
+      <view class="donation-popup-body">
+        <view class="donation-amount-title">选择捐赠金额</view>
+        <view class="donation-amount-list">
+          <view
+            class="donation-amount-item {{selectedDonation === item ? 'selected' : ''}}"
+            wx:for="{{donationOptions}}"
+            wx:key="index"
+            data-amount="{{item}}"
+            bindtap="onSelectDonation"
+          >
+            <text>{{item}}</text>
+          </view>
+        </view>
+        <view class="donation-custom">
+          <text class="donation-custom-label">自定义金额</text>
+          <input
+            class="donation-custom-input"
+            type="number"
+            placeholder="输入金额"
+            bindinput="onDonationAmountInput"
+            value="{{customDonationAmount}}"
+          />
+        </view>
+        <button class="donation-pay-btn {{(selectedDonation || customDonationAmount) ? 'active' : ''}}" bindtap="onConfirmDonation">确认捐赠</button>
+      </view>
+    </view>
+  </view>
+
+  <view class="payment-popup-overlay" wx:if="{{showConfirmPopup}}" bindtap="onCloseConfirmPopup">
+    <view class="payment-popup-content" catchtap="stopBubble">
+      <view class="popup-header">
+        <text class="popup-title">确认支付</text>
+      </view>
+      <view class="confirm-popup-body">
+        <view class="confirm-icon">💳</view>
+        <view class="confirm-text">请确认你是否已完成支付</view>
+        <view class="confirm-hint">完成支付后，点击下方按钮确认</view>
+      </view>
+      <view class="confirm-btn-row">
+        <button class="confirm-cancel-btn" bindtap="onCloseConfirmPopup">尚未支付</button>
+        <button class="confirm-pay-btn" bindtap="onConfirmPaid">已完成支付</button>
+      </view>
+    </view>
+  </view>
+
+  <tabbar
+    currentTab="{{currentTab}}"
+    showPopup="{{showPopup}}"
+    currentDate="{{currentDate}}"
+    userAvatar="{{userAvatar}}"
+    flowerName="{{flowerName}}"
+    bind:switchTab="switchTab"
+    bind:showPopup="showPopup"
+    bind:hidePopup="hidePopup"
+  />
+</view>

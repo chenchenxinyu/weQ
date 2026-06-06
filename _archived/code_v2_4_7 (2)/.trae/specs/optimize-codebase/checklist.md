@@ -1,0 +1,7 @@
+- [x] request.js 添加了统一 loading 控制和错误处理
+- [x] 公共样式已提取到 app.wxss，重复样式减少
+- [x] F4 积分页面 WXML 嵌套层级减少
+- [x] F4 积分页面 JS 逻辑已拆分
+- [x] 积分商城页面列表渲染已优化
+- [x] 积分细则页面滚动性能已优化
+- [x] server.py 和 sqlcmd.md 未被修改

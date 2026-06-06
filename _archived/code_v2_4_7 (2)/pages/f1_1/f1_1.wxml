@@ -1,0 +1,114 @@
+<view class="codefun_-flex-col codefun_-justify-start page">
+  <view class="scroll-container">
+    <view class="codefun_-flex-col section">
+      <view class="codefun_-flex-row codefun_-justify-center codefun_-items-center codefun_-relative section_2">
+        <view class="codefun_-flex-row codefun_-items-center pos">
+          <image class="codefun_-shrink-0 image" src="/image/06eb08024b1cafdaa956fa582a71d6be.png" />
+          <text class="text" bindtap="onClickBack">返回</text>
+        </view>
+        <text class="text_2">成为志愿者</text>
+      </view>
+      <view class="codefun_-mt-20 codefun_-flex-col group">
+        <view class="codefun_-flex-col section_3">
+          <view class="codefun_-flex-col section_4">
+            <text class="codefun_-self-start text_3">🙋</text>
+            <view class="codefun_-flex-col codefun_-self-stretch group_2 mt-21">
+              <text class="codefun_-self-start text_4">钛大侠 · 钛小仙招募中</text>
+              <text class="codefun_-mt-12 codefun_-self-stretch font text_5">
+                如果你擅长倾听、有过相似的经历、或者在某些领域有积累，欢迎成为港湾的志愿者，为其他柒客提供陪伴与支持。
+              </text>
+            </view>
+          </view>
+        </view>
+        <view class="codefun_-flex-col section_5 view">
+          <view class="codefun_-flex-row codefun_-items-center">
+            <text class="font_2 text_6">💛</text>
+            <text class="codefun_-ml-16 font_2 text_7">关于报酬</text>
+          </view>
+          <view class="codefun_-mt-14 codefun_-flex-col">
+            <view>
+              <text class="font text_8">
+                港湾不对求助者收取任何费用。但我们鼓励那些真正得到帮助的柒客，根据自己的意愿给予志愿者一点报酬——
+              </text>
+              <text class="font_2 text_9">无论金额大小，这是对付出时间的人最真实的认可</text>
+              <text class="font text_10">，也是这段善意能够长期持续的方式。</text>
+            </view>
+            <view class="codefun_-flex-col group_3 mt-13">
+              <text class="codefun_-self-start font_3 text_11">志愿者不承担义务</text>
+              <view class="codefun_-flex-row codefun_-items-center codefun_-self-stretch mt-15">
+                <view class="section_6"></view>
+                <text class="font_3 text_12 ml-7">你可以选择接受或婉拒任何求助请求</text>
+              </view>
+              <view class="codefun_-flex-row codefun_-items-center codefun_-self-stretch mt-15">
+                <view class="section_6"></view>
+                <text class="font_3 text_13 ml-7">没有强制的在线时间或响应频率要求</text>
+              </view>
+              <view class="codefun_-flex-row codefun_-items-center codefun_-self-stretch mt-15">
+                <view class="section_6"></view>
+                <text class="font_3 text_14 ml-7">七钛团队会为志愿者提供支持和保护</text>
+              </view>
+            </view>
+          </view>
+        </view>
+        <view class="codefun_-flex-col group_4">
+          <view class="codefun_-flex-col section_5 view_2">
+            <view class="codefun_-flex-row codefun_-items-center">
+              <text class="font_2 text_6">✨</text>
+              <text class="codefun_-ml-16 font_2 text_15">我们在寻找……</text>
+            </view>
+            <view class="codefun_-mt-10 codefun_-flex-col">
+              <view class="category-grid">
+                <view wx:for="{{categories}}" wx:key="name" class="category-item {{selectedCategory === item.key ? 'selected' : ''}}" bindtap="selectCategory" data-key="{{item.key}}">
+                  <text class="category-icon">{{item.icon}}</text>
+                  <text class="category-name">{{item.name}}</text>
+                </view>
+              </view>
+            </view>
+          </view>
+
+          <view class="input-section">
+            <view class="section-title">
+              <text>📝 你的优势与经历</text>
+              <text class="required-hint">（必填）</text>
+            </view>
+            <textarea class="idea-input" style="color: #1a1a1a; background-color: #fafafa;" placeholder="请简单介绍你的背景、擅长的领域、为什么想成为志愿者..." maxlength="500" value="{{applicationContent}}" bindinput="onContentInput" placeholder-class="input-placeholder" adjust-position cursor-spacing="30" confirm-type="done" selection-color="#1a1a1a" />
+            <text class="char-count"><text>{{applicationContent.length}}/500</text></text>
+          </view>
+
+          <view class="submit-btn-area">
+            <view class="submit-btn {{canSubmit ? 'active' : ''}}" bindtap="submitApplication">
+              提交申请
+            </view>
+          </view>
+          
+          <view class="notice-text">
+            <text class="notice-icon">💡</text>
+            <text class="notice-content">提交后我们会在3个工作日内通过小程序消息和邮件联系你</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 未登录引导弹窗 -->
+  <view wx:if="{{showLoginGuide}}" class="popup-overlay" catchtap="closeLoginGuide">
+    <view class="login-guide-popup" catchtap="stopBubble">
+      <view class="login-guide-icon">🔐</view>
+      <text class="login-guide-title">请先登录</text>
+      <text class="login-guide-desc">登录后才能申请成为志愿者</text>
+      <view class="login-guide-btn" bindtap="goToLogin">
+        去登录
+      </view>
+      <text class="login-guide-later" bindtap="closeLoginGuide">稍后再说</text>
+    </view>
+  </view>
+
+  <tabbar
+    currentTab="{{currentTab}}"
+    showPopup="{{showPopup}}"
+    currentDate="{{currentDate}}"
+    bind:switchTab="switchTab"
+    bind:showPopup="showPopup"
+    bind:hidePopup="hidePopup"
+  />
+</view>

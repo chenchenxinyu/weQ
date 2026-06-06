@@ -1,0 +1,109 @@
+<view class="codefun_-flex-col page">
+  <view class="scroll-container">
+    <view class="codefun_-flex-col section">
+      <view class="codefun_-flex-row codefun_-justify-between codefun_-items-center header">
+        <text class="header-title">柒客</text>
+        <view class="logout-btn" bindtap="onClickLogout">
+          <text class="logout-text">退出</text>
+        </view>
+      </view>
+
+      <view wx:if="{{userInfo}}" class="codefun_-mt-18 codefun_-flex-col">
+        <view class="profile-card" bindtap="onClickCard">
+          <view class="profile-header">
+            <view class="profile-header-left">
+              <view class="dots">
+                <view class="dot red"></view>
+                <view class="dot green"></view>
+                <view class="dot blue"></view>
+              </view>
+              <text class="profile-label">七钛空间</text>
+            </view>
+          </view>
+          <view class="profile-content">
+            <view class="profile-info">
+              <text class="profile-name">{{userInfo.nickname || '柒客'}}</text>
+              <view class="profile-id-row">
+                <text class="profile-id-label">柒客ID</text>
+                <text class="profile-id">{{userInfo.qike_id}}</text>
+              </view>
+              <view class="profile-birthday-row" wx:if="{{userInfo.create_time || userInfo.created_at}}">
+                <text class="profile-birthday-label">七钛生日</text>
+                <text class="profile-birthday">{{birthdayDate}}</text>
+              </view>
+            </view>
+            <view class="profile-avatar">
+              <view class="avatar-container">
+                <view class="avatar-ring"></view>
+                <image wx:if="{{userAvatarUrl}}" class="avatar-image" src="{{userAvatarUrl}}" mode="aspectFill" />
+                <text wx:else class="avatar-emoji">{{userAvatar}}</text>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <view class="codefun_-mt-6 codefun_-flex-col menu-section">
+        <view class="menu-item" bindtap="onClickM1">
+          <view class="menu-icon-wrapper yellow">
+            <text class="menu-icon">💛</text>
+          </view>
+          <text class="menu-title">七钛基金</text>
+          <view class="menu-tags">
+            <view class="menu-tag red">
+              <text class="menu-tag-text">付费</text>
+            </view>
+            <view class="menu-tag green">
+              <text class="menu-tag-text">限免</text>
+            </view>
+          </view>
+          <image class="menu-arrow" src="/image/ae32a5c2db74ec6db474fb51aec5e007.png" />
+        </view>
+
+        <view class="menu-item" bindtap="onClickM2">
+          <view class="menu-icon-wrapper">
+            <text class="menu-icon">🛡️</text>
+          </view>
+          <text class="menu-title">举报监督</text>
+          <image class="menu-arrow" src="/image/ae32a5c2db74ec6db474fb51aec5e007.png" />
+        </view>
+
+        <view class="menu-item" bindtap="onClickM3">
+          <view class="menu-icon-wrapper">
+            <text class="menu-icon">🚀</text>
+          </view>
+          <text class="menu-title">共创空间</text>
+          <image class="menu-arrow" src="/image/ae32a5c2db74ec6db474fb51aec5e007.png" />
+        </view>
+
+        <view class="menu-item" bindtap="onClickM4">
+          <view class="menu-icon-wrapper">
+            <text class="menu-icon">⚙️</text>
+          </view>
+          <text class="menu-title">信息设置</text>
+          <image class="menu-arrow" src="/image/ae32a5c2db74ec6db474fb51aec5e007.png" />
+        </view>
+
+        <view class="menu-item" bindtap="onClickM5">
+          <view class="menu-icon-wrapper blue">
+            <text class="menu-icon">ℹ️</text>
+          </view>
+          <text class="menu-title">关于我们</text>
+          <image class="menu-arrow" src="/image/ae32a5c2db74ec6db474fb51aec5e007.png" />
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <tabbar
+    currentTab="{{currentTab}}"
+    showPopup="{{showPopup}}"
+    currentDate="{{currentDate}}"
+    userAvatar="{{userAvatar}}"
+    userAvatarUrl="{{userAvatarUrl}}"
+    flowerName="{{flowerName}}"
+    bind:switchTab="switchTab"
+    bind:showPopup="showPopup"
+    bind:hidePopup="hidePopup"
+  />
+</view>

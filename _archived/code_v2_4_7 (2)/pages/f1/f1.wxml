@@ -1,0 +1,206 @@
+<view class="codefun_-flex-col codefun_-justify-start page">
+  <view class="scroll-container">
+    <view class="codefun_-flex-col section">
+      <view class="codefun_-flex-row codefun_-justify-center codefun_-items-center codefun_-relative section_2">
+        <view class="codefun_-flex-row codefun_-items-center pos_2" bindtap="onClickBack">
+          <image class="codefun_-shrink-0 image" src="/image/06eb08024b1cafdaa956fa582a71d6be.png" />
+          <text class="codefun_-ml-4 font text">返回</text>
+        </view>
+        <text class="text_2">港湾</text>
+        <view class="codefun_-flex-row group pos" bindtap="onClickF1_1">
+          <text class="font_2 text_3">🙋</text>
+          <text class="codefun_-ml-6 font_2 text_4">成为志愿者</text>
+        </view>
+      </view>
+      <view class="codefun_-mt-20 codefun_-flex-col group_2">
+        <view class="codefun_-flex-col codefun_-justify-start section_3">
+          <view class="codefun_-flex-col section_4">
+            <text class="codefun_-self-start text_5">🏠</text>
+            <text class="codefun_-self-start text_6">七钛空间是你的后盾</text>
+            <text class="codefun_-self-start font_3 text_7">信息、情绪、困惑、副业、规划……</text>
+            <view class="codefun_-flex-col codefun_-self-stretch group_3">
+              <view>
+                <text class="font_3">无论你在哪个节点，这里都有</text>
+                <text class="font_4 text_8">钛大侠</text>
+                <text class="font_3">和</text>
+                <text class="font_4 text_9">钛小仙</text>
+                <text class="font_3">希望能帮助到你。</text>
+              </view>
+              <view class="codefun_-flex-col codefun_-justify-start section_5 mt-15">
+                <view class="group_4">
+                  <text class="font_3 text_10">💛</text>
+                  <text class="text_12">港湾不收取额外费用。</text>
+                  <text class="font_5 text_11">
+                    但对于真正帮助到你的志愿者，我们希望你能给予一点小小的报酬——这不是要求，而是为了让这份善意得以长期维系。
+                  </text>
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+        <view class="codefun_-flex-col mt-25">
+          <text class="codefun_-self-start font_5 text_13">选择最符合你当前情况的分类</text>
+          <view class="codefun_-mt-16 codefun_-flex-col codefun_-self-stretch">
+            <view class="codefun_-flex-col">
+              <view class="codefun_-flex-row codefun_-items-center section_6" style="{{selectedCategory === 'emotion' ? 'background-color:#f0f6ff;border-color:#5b9bd5' : ''}}" bindtap="selectCategory" data-category="emotion">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center codefun_-shrink-0 text-wrapper">
+                  <text class="font_7">🌊</text>
+                </view>
+                <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                  <text class="font_6 text_14">情绪疏导</text>
+                  <text class="codefun_-mt-10 font_5">感到低落、焦虑、迷茫，需要一个倾听的出口</text>
+                </view>
+                <text wx:if="{{selectedCategory === 'emotion'}}" class="check-icon" style="color:#5b9bd5">✓</text>
+              </view>
+              <view class="codefun_-flex-row codefun_-items-center section_6 mt-9" style="{{selectedCategory === 'info' ? 'background-color:#fef9ed;border-color:#e6a23c' : ''}}" bindtap="selectCategory" data-category="info">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper">
+                  <text class="font_7">💡</text>
+                </view>
+                <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                  <text class="font_6 text_15">信息困境</text>
+                  <text class="codefun_-mt-10 font_5 text_16">不知道如何获取资源、机会或有效信息</text>
+                </view>
+                <text wx:if="{{selectedCategory === 'info'}}" class="check-icon" style="color:#e6a23c">✓</text>
+              </view>
+              <view class="codefun_-flex-row codefun_-items-center section_6 mt-9" style="{{selectedCategory === 'confusion' ? 'background-color:#f5f3fc;border-color:#8b7bc4' : ''}}" bindtap="selectCategory" data-category="confusion">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center codefun_-shrink-0 text-wrapper">
+                  <text class="font_7">🔍</text>
+                </view>
+                <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                  <text class="font_6 text_17">困惑与思考</text>
+                  <text class="codefun_-mt-10 font_5">对某件事、某个选择感到困惑，想听听不同视角</text>
+                </view>
+                <text wx:if="{{selectedCategory === 'confusion'}}" class="check-icon" style="color:#8b7bc4">✓</text>
+              </view>
+              <view class="codefun_-flex-row codefun_-items-center section_6 mt-9" style="{{selectedCategory === 'sideline' ? 'background-color:#edfaf6;border-color:#45b5a3' : ''}}" bindtap="selectCategory" data-category="sideline">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper">
+                  <text class="font_7">🌱</text>
+                </view>
+                <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                  <text class="font_6 text_18">副业探索</text>
+                  <text class="codefun_-mt-10 font_5 text_19">想尝试斜杠、副业或变现，不知从哪里开始</text>
+                </view>
+                <text wx:if="{{selectedCategory === 'sideline'}}" class="check-icon" style="color:#45b5a3">✓</text>
+              </view>
+              <view class="codefun_-flex-row codefun_-items-center section_6 mt-9" style="{{selectedCategory === 'planning' ? 'background-color:#fff5f2;border-color:#e05d4a' : ''}}" bindtap="selectCategory" data-category="planning">
+                <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper">
+                  <text class="font_7">🧭</text>
+                </view>
+                <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                  <text class="font_6 text_20">规划与方向</text>
+                  <text class="codefun_-mt-10 font_5 text_21">对未来感到不确定，希望梳理思路和路径</text>
+                </view>
+                <text wx:if="{{selectedCategory === 'planning'}}" class="check-icon" style="color:#e05d4a">✓</text>
+              </view>
+            </view>
+            <view class="codefun_-mt-22 codefun_-flex-col">
+              <view class="codefun_-flex-row section_11">
+                <text class="codefun_-shrink-0 codefun_-self-start font_6 text_24">🔒</text>
+                <text class="codefun_-flex-1 codefun_-self-center font_5 text_23 ml-15">
+                  你的所有内容仅由七钛空间运营成员查看，严格保密，不会在任何公开场合披露。请放心表达真实情况。
+                </text>
+              </view>
+              <view class="codefun_-mt-20 codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_3 {{selectedCategory ? 'active' : ''}}" style="{{selectedCategory ? 'background:linear-gradient(135deg,' + categoryColor + ',' + categoryColorEnd + ')' : ''}}" bindtap="onSubmitBtn">
+                <text class="font text_25">{{selectedCategory ? '发起 · ' + selectedCategoryText : '请先选择类型'}}</text>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+  <tabbar
+    currentTab="{{currentTab}}"
+    showPopup="{{showPopup}}"
+    currentDate="{{currentDate}}"
+    bind:switchTab="switchTab"
+    bind:showPopup="showPopup"
+    bind:hidePopup="hidePopup"
+  />
+
+  <!-- 发送方式选择弹窗 -->
+  <view wx:if="{{showSendPopup}}" class="popup-overlay" catchtap="closeSendPopup">
+    <view class="send-popup-content" catchtap="stopBubble">
+      <view class="popup-handle"></view>
+      <view class="popup-title-row">
+        <text class="popup-title-icon">{{categoryIcon}}</text>
+        <text class="popup-title">{{selectedCategoryText}}</text>
+      </view>
+      <text class="popup-desc">选择你想要的方式告诉我们你的情况</text>
+
+      <view class="send-option {{preferredSendMethod === 'in_app' ? 'preferred-option' : ''}}" style="{{'border-left:6rpx solid ' + categoryColor}}" bindtap="onSelectInApp">
+        <view class="send-option-left">
+          <text class="send-option-icon">📩</text>
+          <view class="send-option-info">
+            <text class="send-option-title">在小程序内直接发送</text>
+            <text class="send-option-desc">输入内容后直接发送</text>
+            <text class="send-option-desc-second">运营团队会在小程序和邮件双渠道回复</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="send-option {{preferredSendMethod === 'copy_email' ? 'preferred-option' : ''}}" style="{{'border-left:6rpx solid ' + categoryColor}}" bindtap="onSelectCopyEmail">
+        <view class="send-option-left">
+          <text class="send-option-icon">📧</text>
+          <view class="send-option-info">
+            <text class="send-option-title">复制邮箱手动发送</text>
+            <text class="send-option-desc">复制邮箱到邮件App发送</text>
+            <text class="send-option-desc-second">运营团队会在邮件和小程序双渠道回复</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="privacy-notice">
+        <text class="privacy-icon">🔒</text>
+        <view class="privacy-text-container">
+          <text class="privacy-text">我们承诺保护你的隐私</text>
+          <text class="privacy-text-second">所有内容仅运营成员可见，不会在任何公开场合披露</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 小程序内发送弹窗 -->
+  <view wx:if="{{showInAppSend}}" class="popup-overlay" catchtap="closeInAppSend">
+    <view class="send-popup-content" catchtap="stopBubble">
+      <scroll-view scroll-y class="popup-scroll-view" scroll-into-view="{{scrollIntoView}}">
+        <view class="popup-handle"></view>
+        <view class="popup-title-row">
+          <text class="popup-title-icon">{{categoryIcon}}</text>
+          <text class="popup-title">{{selectedCategoryText}}</text>
+        </view>
+        <text class="popup-desc">请简要描述你的情况，我们会尽力帮助你</text>
+
+        <view class="content-input-area" id="input-area">
+          <textarea class="content-input" style="color: #1a1a1a !important; background-color: #fafafa !important;" placeholder-style="color: rgba(80, 80, 100, 0.5);" placeholder="请描述你的情况或困惑..." maxlength="1000" value="{{messageContent}}" bindinput="onContentInput" bindfocus="onInputFocus" bindblur="onInputBlur" adjust-position cursor-spacing="120" confirm-type="send" selection-color="#1a1a1a" />
+          <view class="char-count"><text>{{messageContent.length}}/1000</text></view>
+        </view>
+
+        <view class="privacy-notice">
+          <text class="privacy-icon">🔒</text>
+          <view class="privacy-text-container">
+            <text class="privacy-text">你的隐私受到保护</text>
+            <text class="privacy-text-second">内容仅运营成员可见</text>
+          </view>
+        </view>
+      </scroll-view>
+
+      <view class="confirm-send-btn-fixed {{messageContent.length > 0 ? 'active' : ''}}" style="{{messageContent.length > 0 ? 'background:linear-gradient(135deg,' + categoryColor + ',' + categoryColorEnd + ')' : ''}}" bindtap="confirmSend">
+        确认发送
+      </view>
+    </view>
+  </view>
+
+  <!-- 未登录引导弹窗 -->
+  <view wx:if="{{showLoginGuide}}" class="popup-overlay" catchtap="closeLoginGuide">
+    <view class="login-guide-popup" catchtap="stopBubble">
+      <view class="login-guide-icon">🔐</view>
+      <text class="login-guide-title">请先登录</text>
+      <text class="login-guide-desc">登录后才能使用此功能</text>
+      <view class="login-guide-btn" bindtap="goToLogin">
+        去登录
+      </view>
+      <text class="login-guide-later" bindtap="closeLoginGuide">稍后再说</text>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,45 @@
+<view class="codefun_-flex-col page">
+  <view class="scroll-container">
+    <view class="divider"></view>
+    <view class="codefun_-flex-col group">
+      <view class="codefun_-flex-col">
+        <view class="codefun_-flex-row codefun_-justify-between codefun_-items-center group_2">
+          <view class="codefun_-flex-row codefun_-items-center">
+            <image class="codefun_-shrink-0 image" src="/image/14bf0c32a35c0d310d53aaa92ef2febe.png" />
+            <text class="font text codefun_-ml-6" bind:tap="onClick">返回</text>
+          </view>
+          <text class="font text_2">7 / 14</text>
+        </view>
+        <view class="codefun_-flex-row divider_2">
+          <view class="section"></view><view class="section ml-5"></view><view class="section ml-5"></view>
+          <view class="section ml-5"></view><view class="section ml-5"></view><view class="section ml-5"></view>
+          <view class="section ml-5"></view><view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+        </view>
+      </view>
+      <view class="codefun_-flex-col codefun_-items-start group_3">
+        <text class="text_3">价值观探索</text>
+        <text class="text_4 codefun_-mt-20">你如何看待竞争与共赢？</text>
+        <text class="font text_5 codefun_-mt-20">七钛的核心：合作远远多于竞争</text>
+      </view>
+      <view class="codefun_-flex-col codefun_-self-stretch list">
+        <view
+          class="codefun_-flex-row codefun_-items-center list-item mt-9 {{selectedIndex === index ? 'selected' : ''}}"
+          wx:for="{{options}}"
+          wx:for-item="item"
+          wx:for-index="index"
+          wx:key="value"
+          data-index="{{index}}"
+          bindtap="onSelectItem"
+        >
+          <text class="font_2">{{item.icon}}</text>
+          <text class="font text_6 ml-21">{{item.label}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_2 {{canNext ? 'active' : ''}}" bindtap="onClick_1">
+    <text class="text_7">下一步</text>
+  </view>
+</view>

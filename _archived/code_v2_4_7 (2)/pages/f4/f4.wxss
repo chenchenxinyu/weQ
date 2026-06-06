@@ -1,0 +1,325 @@
+/* F4 积分页面专属样式 */
+
+.points-card {
+  margin: 24rpx 32rpx;
+  border-radius: 32rpx;
+  padding: 40rpx 32rpx;
+}
+
+.points-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24rpx;
+}
+
+.level-badge {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.2);
+  padding: 8rpx 20rpx;
+  border-radius: 30rpx;
+}
+
+.level-icon {
+  font-size: 32rpx;
+  margin-right: 8rpx;
+}
+
+.level-name {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #fff;
+}
+
+.level-progress {
+  text-align: right;
+}
+
+.next-level-text {
+  font-size: 24rpx;
+  color: rgba(255,255,255,0.9);
+}
+
+.points-display {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 32rpx;
+}
+
+.points-number {
+  font-size: 88rpx;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1;
+}
+
+.points-unit {
+  font-size: 28rpx;
+  color: rgba(255,255,255,0.9);
+  margin-left: 12rpx;
+}
+
+.quick-actions {
+  display: flex;
+  gap: 20rpx;
+}
+
+.action-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255,255,255,0.15);
+  padding: 24rpx 16rpx;
+  border-radius: 20rpx;
+}
+
+.action-icon {
+  font-size: 40rpx;
+  margin-bottom: 8rpx;
+}
+
+.action-text {
+  font-size: 26rpx;
+  color: #fff;
+  font-weight: 500;
+}
+
+.certify-card {
+  margin: 0 32rpx 24rpx;
+  border-radius: 24rpx;
+  padding: 28rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.certify-left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.certify-icon {
+  font-size: 56rpx;
+  margin-right: 20rpx;
+}
+
+.certify-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.certify-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.certify-desc {
+  font-size: 24rpx;
+  color: #888;
+}
+
+.certify-arrow {
+  width: 32rpx;
+  height: 32rpx;
+}
+
+.section {
+  margin: 0 32rpx 24rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+.methods-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.method-item {
+  border-radius: 20rpx;
+  padding: 24rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.method-left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.method-icon {
+  font-size: 48rpx;
+  margin-right: 20rpx;
+}
+
+.method-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6rpx;
+}
+
+.method-name {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.method-desc {
+  font-size: 24rpx;
+  color: #888;
+}
+
+.method-points {
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.records-list {
+  border-radius: 20rpx;
+  padding: 24rpx;
+}
+
+.record-item {
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #f5f5f5;
+}
+
+.record-item:last-child {
+  border-bottom: none;
+}
+
+.record-left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.record-icon {
+  font-size: 40rpx;
+  margin-right: 16rpx;
+}
+
+.record-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6rpx;
+}
+
+.record-desc {
+  font-size: 28rpx;
+  color: #333;
+}
+
+.record-time {
+  font-size: 22rpx;
+  color: #aaa;
+}
+
+.record-points {
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.upload-modal {
+  background: #fff;
+  border-radius: 30rpx;
+  overflow: hidden;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.modal-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.close-btn {
+  font-size: 48rpx;
+  color: #aaa;
+  line-height: 1;
+}
+
+.upload-content {
+  padding: 32rpx;
+}
+
+.upload-hint {
+  font-size: 28rpx;
+  color: #333;
+  margin-bottom: 24rpx;
+  display: block;
+}
+
+.upload-area {
+  width: 100%;
+  height: 300rpx;
+  background: #f5f5f5;
+  border-radius: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 24rpx;
+}
+
+.preview-image {
+  width: 100%;
+  height: 100%;
+}
+
+.upload-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.upload-icon {
+  font-size: 64rpx;
+}
+
+.upload-text {
+  font-size: 28rpx;
+  color: #888;
+}
+
+.upload-tip {
+  text-align: center;
+  margin-bottom: 32rpx;
+}
+
+.upload-tip text {
+  font-size: 26rpx;
+  color: #666;
+}
+
+.upload-confirm-btn {
+  width: 100%;
+  height: 88rpx;
+  color: #fff;
+  font-size: 30rpx;
+  font-weight: 500;
+  border-radius: 44rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

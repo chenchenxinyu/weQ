@@ -1,0 +1,95 @@
+page {
+  background-color: #f7f6f2;
+  width: 100%;
+  height: 100%;
+}
+
+.page {
+  background-color: #f7f6f2;
+  width: 100%;
+  height: 100%;
+}
+
+.scroll-container {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  padding-bottom: 320rpx;
+}
+
+.divider {
+  background-image: linear-gradient(90deg, #e05d4a 0%, #45b5a3 50%, #5b9bd5 100%);
+  height: 10rpx;
+}
+
+.list-item {
+  background-color: #ffffff;
+  border-radius: 30rpx;
+  box-shadow: 0 4rpx 10rpx rgba(0, 0, 0, 0.03);
+  border: 2rpx solid rgba(0, 0, 0, 0.07);
+}
+
+.text-primary {
+  color: #1a1a1a;
+}
+
+.text-secondary {
+  color: #2a2a2a;
+}
+
+.text-tertiary {
+  color: #646478;
+}
+
+.text-accent {
+  color: #e05d4a;
+}
+
+.bg-primary {
+  background-color: #f7f6f2;
+}
+
+.bg-white {
+  background-color: #ffffff;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.flex-row {
+  flex-direction: row;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-around {
+  justify-content: space-around;
+}
+
+.relative {
+  position: relative;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.fixed {
+  position: fixed;
+}
+

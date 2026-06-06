@@ -1,0 +1,82 @@
+<view class="codefun_-flex-col codefun_-justify-start page">
+  <view class="scroll-container">
+    <view class="codefun_-flex-col section">
+      <view class="codefun_-flex-row codefun_-justify-center codefun_-items-center codefun_-relative section_2">
+        <view class="codefun_-flex-row codefun_-items-center pos" bindtap="onClickBack">
+          <image class="codefun_-shrink-0 image" src="/image/06eb08024b1cafdaa956fa582a71d6be.png" />
+          <text class="codefun_-ml-4 text">返回</text>
+        </view>
+        <text class="text_2">共创空间</text>
+      </view>
+      <view class="codefun_-mt-20 codefun_-flex-col group">
+        <view class="codefun_-flex-col section_3">
+          <view class="codefun_-shrink-0 codefun_-self-stretch divider"></view>
+          <view class="codefun_-flex-row codefun_-items-center codefun_-self-start group_2 view">
+            <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper">
+              <text class="text_4">🚀</text>
+            </view>
+            <view class="codefun_-ml-10 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+              <text class="font text_3">共创意见 & 加入我们</text>
+              <text class="codefun_-mt-6 font_2 text_5">一起建设七钛空间</text>
+            </view>
+          </view>
+          <text class="codefun_-self-stretch font text_6">
+            我们非常愿意听取你的建议。你的想法或合作需求，都是七钛空间进步的动力。
+          </text>
+
+          <view class="category-section">
+            <text class="section-label">我想…</text>
+            <view class="grid">
+              <view wx:for="{{categories}}" wx:key="key" class="grid-item {{selectedCategory === item.key ? 'selected' : ''}}" bindtap="selectCategory" data-key="{{item.key}}">
+                <text>{{item.icon}}</text>
+                <text>{{item.name}}</text>
+              </view>
+            </view>
+          </view>
+
+          <view class="input-section">
+            <view class="input-title-row">
+              <text class="input-title">💭 你的想法</text>
+              <text class="input-hint">（至少10字）</text>
+            </view>
+            <textarea class="idea-input" style="color: #1a1a1a; background-color: #fafafa;" placeholder="把你的想法告诉我们，越具体越好～" maxlength="500" value="{{feedbackContent}}" bindinput="onContentInput" placeholder-class="input-placeholder" adjust-position cursor-spacing="30" confirm-type="done" selection-color="#1a1a1a" />
+            <text class="char-count"><text>{{feedbackContent.length}}/500</text></text>
+          </view>
+
+          <view class="submit-btn-area">
+            <view class="submit-btn {{canSubmit ? 'active' : ''}}" bindtap="submitFeedback">
+              提交反馈
+            </view>
+          </view>
+
+          <view class="notice-text">
+            <text class="notice-icon">📧</text>
+            <text class="notice-content">提交后我们会在三个工作日内通过小程序消息和邮件回复你</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 未登录引导弹窗 -->
+  <view wx:if="{{showLoginGuide}}" class="popup-overlay" catchtap="closeLoginGuide">
+    <view class="login-guide-popup" catchtap="stopBubble">
+      <view class="login-guide-icon">🔐</view>
+      <text class="login-guide-title">请先登录</text>
+      <text class="login-guide-desc">登录后才能提交反馈</text>
+      <view class="login-guide-btn" bindtap="goToLogin">
+        去登录
+      </view>
+      <text class="login-guide-later" bindtap="closeLoginGuide">稍后再说</text>
+    </view>
+  </view>
+
+  <tabbar
+    currentTab="{{currentTab}}"
+    showPopup="{{showPopup}}"
+    currentDate="{{currentDate}}"
+    bind:switchTab="switchTab"
+    bind:showPopup="showPopup"
+    bind:hidePopup="hidePopup"
+  />
+</view>

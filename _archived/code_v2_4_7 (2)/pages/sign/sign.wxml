@@ -1,0 +1,86 @@
+<view class="codefun_-flex-col page">
+  <view class="scroll-container">
+    <view class="divider"></view>
+    <view class="codefun_-flex-col group">
+      <view class="codefun_-flex-row codefun_-items-center group_2">
+        <image class="codefun_-shrink-0 image" src="/image/14bf0c32a35c0d310d53aaa92ef2febe.png" />
+        <text class="font text codefun_-ml-6" bind:tap="onClick">返回</text>
+      </view>
+    </view>
+
+    <view class="content-container">
+      <view class="dots">
+        <view class="dot dot-1"></view>
+        <view class="dot dot-2"></view>
+        <view class="dot dot-3"></view>
+      </view>
+      <text class="text_3">欢迎回来</text>
+      <text class="text_4">使用手机号或邮箱登录</text>
+
+      <view class="demo-card codefun_-mt-32">
+        <view class="codefun_-flex-row codefun_-items-center demo-header">
+          <text class="demo-icon">💡</text>
+          <text class="demo-title">演示账号</text>
+        </view>
+        <view class="codefun_-flex-row codefun_-justify-between codefun_-items-center demo-content">
+          <view class="codefun_-flex-col">
+            <text class="demo-label">手机号：{{demoPhone}}</text>
+            <text class="demo-label">密码：{{demoPassword}}</text>
+          </view>
+          <view class="demo-btn" bindtap="fillDemoAccount">
+            <text class="demo-btn-text">一键填入</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="demo-card codefun_-mt-24 default-password-card">
+        <view class="codefun_-flex-row codefun_-items-center demo-header">
+          <text class="demo-icon">🔑</text>
+          <text class="demo-title">老用户默认密码</text>
+        </view>
+        <view class="demo-content">
+          <text class="demo-label">数据库密码为空时，默认密码为：</text>
+          <text class="demo-default-password">1234567</text>
+        </view>
+      </view>
+
+      <view class="codefun_-flex-col input-group codefun_-mt-32">
+        <text class="label">手机号 / 邮箱</text>
+        <view class="input-wrapper">
+          <text class="input-icon">👤</text>
+          <input 
+            class="input" 
+            placeholder="如 13800138000" 
+            value="{{account}}"
+            bindinput="onAccountInput"
+          />
+        </view>
+      </view>
+
+      <view class="codefun_-flex-col input-group codefun_-mt-24">
+        <text class="label">密码</text>
+        <view class="input-wrapper">
+          <text class="input-icon">🔒</text>
+          <input 
+            class="input" 
+            placeholder="请输入密码" 
+            password="{{!showPassword}}"
+            value="{{password}}"
+            bindinput="onPasswordInput"
+          />
+          <text class="eye-icon" bindtap="togglePassword">{{showPassword ? '👁️' : '👁️‍🗨️'}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="button-container">
+    <view class="login-btn" bindtap="onLogin">
+      <text class="login-btn-text">登录</text>
+    </view>
+
+    <view class="apply-btn codefun_-mt-24" bindtap="onApply">
+      <text class="apply-btn-text">✨ 申请成为柒客</text>
+    </view>
+  </view>
+</view>

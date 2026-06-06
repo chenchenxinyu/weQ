@@ -1,0 +1,49 @@
+<view class="codefun_-flex-col page">
+  <view class="scroll-container">
+    <view class="divider"></view>
+    <view class="codefun_-flex-col group codefun_-mt-52">
+      <view class="codefun_-flex-row codefun_-justify-center codefun_-items-center codefun_-self-stretch">
+        <view class="section_2"></view>
+        <view class="section ml-7"></view>
+        <view class="section_3 ml-7"></view>
+      </view>
+      <text class="codefun_-self-center text">七钛空间</text>
+      <text class="codefun_-self-center text_2">QITI SPACE</text>
+      <view class="codefun_-flex-col codefun_-self-stretch group_2">
+        <text class="codefun_-self-center text_3">社群文化理念</text>
+        <view class="codefun_-flex-col codefun_-self-stretch codefun_-mt-26">
+          <view
+            class="codefun_-flex-row codefun_-items-center section_4 list-item mt-11"
+            wx:for="{{items}}"
+            wx:for-item="item"
+            wx:for-index="index"
+            wx:key="index"
+          >
+            <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center codefun_-shrink-0 text-wrapper">
+              <text class="font">0{{index + 1}}</text>
+            </view>
+            <text class="font_2 ml-15">{{item}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="button-container">
+    <view class="codefun_-flex-col codefun_-self-stretch group_3">
+      <view class="codefun_-flex-col codefun_-mt-28">
+        <view class="codefun_-flex-row codefun_-justify-center codefun_-items-center section_9" bind:tap="onClick">
+          <text class="font_4">✨</text>
+          <text class="font_4 text_9 ml-13">成为柒客</text>
+        </view>
+        <view
+          class="codefun_-flex-row codefun_-justify-center codefun_-items-center section_10 mt-11"
+          bind:tap="onClick_1"
+        >
+          <text class="font_5">👋</text>
+          <text class="font_5 text_10 codefun_-ml-12">已是柒客，直接登录</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

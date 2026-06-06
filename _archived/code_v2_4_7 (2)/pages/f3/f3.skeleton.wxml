@@ -1,0 +1,123 @@
+<!--
+此文件为开发者工具生成，生成时间: 2026/4/10下午3:23:30
+使用方法：
+在 C:\Users\ASUS\Desktop\code_v2_4_7\pages\f3\f3.wxml 引入模板
+
+```
+<import src="f3.skeleton.wxml"/>
+<template is="skeleton" wx:if="{{loading}}" />
+```
+
+在 C:\Users\ASUS\Desktop\code_v2_4_7\pages\f3\f3.wxss 中引入样式
+```
+@import "./f3.skeleton.wxss";
+```
+
+更多详细信息可以参考文档：https://developers.weixin.qq.com/miniprogram/dev/devtools/skeleton.html
+-->
+<template name="skeleton">
+  <view class="sk-container">
+    <view class="codefun_-flex-col codefun_-justify-start page">
+      <view class="scroll-container">
+        <view class="codefun_-flex-col section">
+          <view class="codefun_-flex-row codefun_-justify-center codefun_-items-center codefun_-relative section_2">
+            <view class="codefun_-flex-row codefun_-items-center pos">
+              <image class="codefun_-shrink-0 image sk-image"></image>
+              <text class="codefun_-ml-4 font text sk-transparent sk-text--3-8462-599 sk-text">返回</text>
+            </view>
+            <text class="font text_2 sk-transparent sk-text-0-0000-439 sk-text">知识库</text>
+          </view>
+          <view class="codefun_-mt-20 codefun_-flex-col group">
+            <view class="codefun_-flex-col group_2">
+              <view class="codefun_-flex-col codefun_-justify-start section_3 sk-image">
+                <view class="codefun_-flex-col section_4 sk-image">
+                  <text class="codefun_-self-start text_3 sk-transparent sk-text-0-0000-227 sk-text">📚</text>
+                  <text class="codefun_-self-start text_4 sk-transparent sk-text-0-0000-673 sk-text">七钛空间官方知识库</text>
+                  <text class="codefun_-self-stretch font_2 text_5 sk-transparent sk-text-21-4286-497 sk-text">
+                长期原创撰写，包含思维扩展、高质量信息汇总、实习技巧、商业逻辑等大学生受用的内容。              </text>
+                  <view class="codefun_-flex-col codefun_-justify-start codefun_-self-start text-wrapper">
+                    <text class="font_3 text_6 sk-transparent sk-text-5-0000-153 sk-text">💡 推荐桌面端打开，体验更佳</text>
+                  </view>
+                </view>
+              </view>
+              <view class="codefun_-mt-22 codefun_-flex-col">
+                <view class="codefun_-flex-col section_5">
+                  <text class="codefun_-self-start font_4 text_7 sk-transparent sk-text-0-0000-184 sk-text">访问信息</text>
+                  <view class="codefun_-flex-row codefun_-items-center codefun_-self-stretch group_3">
+                    <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_2">
+                      <text class="font sk-transparent sk-text-0-0000-209 sk-text">🌐</text>
+                    </view>
+                    <view class="codefun_-flex-col codefun_-items-start ml-13">
+                      <text class="font_4 text_8 sk-transparent sk-text-0-0000-744 sk-text">知识库地址</text>
+                      <text class="codefun_-mt-10 font_3 text_9 sk-transparent sk-text-0-0000-693 sk-text">飞书知识库 · 七钛空间</text>
+                    </view>
+                  </view>
+                  <view class="codefun_-flex-row codefun_-items-center codefun_-self-stretch group_4">
+                    <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_3">
+                      <text class="font sk-transparent sk-text-0-0000-146 sk-text">🔑</text>
+                    </view>
+                    <view class="codefun_-flex-col ml-13">
+                      <text class="codefun_-self-start font_4 text_10 sk-transparent sk-text-0-0000-834 sk-text">访问密码</text>
+                      <view class="codefun_-flex-row codefun_-items-center codefun_-self-stretch mt-11">
+                        <text class="text_11 sk-transparent sk-text--2-7778-507 sk-text">7tispace</text>
+                        <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center codefun_-shrink-0 text-wrapper_4 ml-5">
+                          <text class="font_3 text_12 sk-transparent sk-text-0-0000-316 sk-text">长按复制</text>
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                </view>
+                <view class="codefun_-mt-16 codefun_-flex-row codefun_-justify-center section_6 sk-image">
+                  <text class="text_13 sk-transparent sk-text-0-0000-971 sk-text">前往知识库</text>
+                  <image class="image_2 ml-7 sk-image"></image>
+                </view>
+              </view>
+            </view>
+            <view class="codefun_-flex-col mt-25">
+              <text class="codefun_-self-start font_4 text_14 sk-transparent sk-text-0-0000-869 sk-text">知识库包含内容</text>
+              <view class="codefun_-mt-16 codefun_-flex-col codefun_-self-stretch">
+                <view class="codefun_-flex-row codefun_-justify-between codefun_-self-start codefun_-relative group_5">
+                  <view class="section_7 sk-image"></view>
+                  <view class="section_8 sk-image"></view>
+                  <view class="codefun_-flex-col list pos_2">
+                    <view class="codefun_-flex-row codefun_-items-center codefun_-mt-8 list-item">
+                      <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_5">
+                        <text class="font_6 sk-transparent sk-text-0-0000-345 sk-text">🧠</text>
+                      </view>
+                      <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                        <text class="font_5 text_15 sk-transparent sk-text-0-0000-869 sk-text">思维扩展</text>
+                        <text class="font_3 text_16 mt-7 sk-transparent sk-text-0-0000-850 sk-text">打破固有认知框架，用不同的思维角度看问题</text>
+                      </view>
+                    </view>
+                    <view class="codefun_-flex-row codefun_-items-center codefun_-mt-8 list-item">
+                      <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_5">
+                        <text class="font_6 sk-transparent sk-text-0-0000-758 sk-text">🧠</text>
+                      </view>
+                      <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                        <text class="font_5 text_15 sk-transparent sk-text-0-0000-88 sk-text">思维扩展</text>
+                        <text class="font_3 text_16 mt-7 sk-transparent sk-text-0-0000-212 sk-text">打破固有认知框架，用不同的思维角度看问题</text>
+                      </view>
+                    </view>
+                    <view class="codefun_-flex-row codefun_-items-center codefun_-mt-8 list-item">
+                      <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_5">
+                        <text class="font_6 sk-transparent sk-text-0-0000-570 sk-text">🧠</text>
+                      </view>
+                      <view class="codefun_-ml-14 codefun_-flex-col codefun_-items-start codefun_-flex-1">
+                        <text class="font_5 text_15 sk-transparent sk-text-0-0000-221 sk-text">思维扩展</text>
+                        <text class="font_3 text_16 mt-7 sk-transparent sk-text-0-0000-477 sk-text">打破固有认知框架，用不同的思维角度看问题</text>
+                      </view>
+                    </view>
+                  </view>
+                  <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center section_9 pos_3 sk-image">
+                    <view class="codefun_-shrink-0 group_6"></view>
+                  </view>
+              
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</template>

@@ -1,0 +1,126 @@
+<view class="page">
+  <view class="scroll-container">
+    <view class="header">
+      <view class="back-btn" bindtap="onClickBack">
+        <image class="back-icon" src="/image/06eb08024b1cafdaa956fa582a71d6be.png" />
+        <text>返回</text>
+      </view>
+      <text class="title">积分中心</text>
+      <view class="placeholder"></view>
+    </view>
+
+    <view class="points-card">
+      <view class="points-header">
+        <view class="level-badge">
+          <text class="level-icon">{{levelInfo.icon}}</text>
+          <text class="level-name">{{levelInfo.name}}</text>
+        </view>
+        <view class="level-progress">
+          <text class="next-level-text">距「{{levelInfo.nextName}}」还差 {{levelInfo.need}} 分</text>
+        </view>
+      </view>
+
+      <view class="points-display">
+        <text class="points-number">{{points}}</text>
+        <text class="points-unit">积分</text>
+      </view>
+
+      <view class="quick-actions">
+        <view class="action-item" bindtap="goToMall">
+          <text class="action-icon">🎁</text>
+          <text class="action-text">积分商城</text>
+        </view>
+        <view class="action-item" bindtap="goToRules">
+          <text class="action-icon">📖</text>
+          <text class="action-text">积分细则</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="certify-card" bindtap="onPartyCertify">
+      <view class="certify-left">
+        <view class="certify-icon">{{isPartyCertified ? '✅' : '🏅'}}</view>
+        <view class="certify-info">
+          <text class="certify-title">{{isPartyCertified ? '中共党员已认证' : '中共党员认证'}}</text>
+          <text class="certify-desc">{{isPartyCertified ? '认证日期：' + partyCertifiedDate : '上传证明图片获得 +5 积分'}}</text>
+        </view>
+      </view>
+      <image class="certify-arrow" src="/image/2bfec15032c828de6d28483ecbcdf093.png" />
+    </view>
+
+    <view class="section">
+      <view class="section-title">获取积分</view>
+      <view class="methods-list">
+        <view class="method-item" wx:for="{{pointMethods}}" wx:key="type">
+          <view class="method-left">
+            <text class="method-icon">{{item.icon}}</text>
+            <view class="method-info">
+              <text class="method-name">{{item.name}}</text>
+              <text class="method-desc">{{item.desc}}</text>
+            </view>
+          </view>
+          <text class="method-points {{item.points >= 0 ? 'plus' : 'minus'}}">{{item.points >= 0 ? '+' : ''}}{{item.points}}分</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="section">
+      <view class="section-title">最近记录</view>
+      <view class="records-list">
+        <view wx:if="{{records.length === 0}}" class="empty-records">
+          <text>暂无积分记录</text>
+        </view>
+        <view wx:else>
+          <view class="record-item" wx:for="{{records}}" wx:key="index">
+            <view class="record-left">
+              <view class="record-icon">{{item.icon}}</view>
+              <view class="record-info">
+                <text class="record-desc">{{item.description}}</text>
+                <text class="record-time">{{item.created_at}}</text>
+              </view>
+            </view>
+            <text class="record-points {{item.points >= 0 ? 'plus' : 'minus'}}">{{item.points >= 0 ? '+' : ''}}{{item.points}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <view class="footer-spacer"></view>
+  </view>
+
+  <view wx:if="{{showUploadModal}}" class="modal-mask" bindtap="onCloseUpload">
+    <view class="modal-content" catchtap="noop">
+      <view class="upload-modal">
+        <view class="modal-header">
+          <text class="modal-title">党员认证</text>
+          <view class="close-btn" bindtap="onCloseUpload">×</view>
+        </view>
+        <view class="upload-content">
+          <text class="upload-hint">请上传党员证明截图或照片</text>
+          <view class="upload-area" bindtap="onChooseImage">
+            <image wx:if="{{certifyImage}}" class="preview-image" src="{{certifyImage}}" mode="aspectFit" />
+            <view wx:else class="upload-placeholder">
+              <text class="upload-icon">📷</text>
+              <text class="upload-text">点击上传图片</text>
+            </view>
+          </view>
+          <view class="upload-tip">
+            <text>认证成功后可获得 5 积分奖励</text>
+          </view>
+          <view class="upload-confirm-btn {{certifyImage ? '' : 'disabled'}}" bindtap="onConfirmUpload">
+            确认认证
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <tabbar
+    currentTab="{{currentTab}}"
+    showPopup="{{showPopup}}"
+    currentDate="{{currentDate}}"
+    bind:switchTab="switchTab"
+    bind:showPopup="showPopup"
+    bind:hidePopup="hidePopup"
+  />
+</view>

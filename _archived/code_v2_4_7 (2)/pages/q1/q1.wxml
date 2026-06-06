@@ -1,0 +1,45 @@
+<view class="codefun_-flex-col page">
+  <view class="scroll-container">
+    <view class="divider"></view>
+    <view class="codefun_-flex-col group">
+      <view class="codefun_-flex-col">
+        <view class="codefun_-flex-row codefun_-justify-between codefun_-items-center group_2">
+          <view class="codefun_-flex-row codefun_-items-center">
+            <image class="codefun_-shrink-0 image" src="/image/14bf0c32a35c0d310d53aaa92ef2febe.png" />
+            <text class="font text codefun_-ml-6" bind:tap="onClick">返回</text>
+          </view>
+          <text class="font text_2">1 / 14</text>
+        </view>
+        <view class="codefun_-flex-row divider_2">
+          <view class="section"></view><view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 view ml-5"></view>
+        </view>
+      </view>
+      <view class="codefun_-flex-col codefun_-items-start group_3">
+        <text class="text_3">基本信息</text>
+        <text class="text_4 codefun_-mt-20">你目前的学习生活状态最符合哪一种</text>
+        <text class="font text_5 codefun_-mt-20">七钛空间旨在给普通人更多机会，985|211大学生仅可通过少数推荐加入，后续所有活动均会隐去学历</text>
+      </view>
+      <view class="codefun_-flex-col codefun_-self-stretch list">
+        <view
+          class="codefun_-flex-row codefun_-items-center list-item mt-9 {{selectedIndex === index ? 'selected' : ''}}"
+          wx:for="{{options}}"
+          wx:for-item="item"
+          wx:for-index="index"
+          wx:key="value"
+          data-index="{{index}}"
+          bindtap="onSelectItem"
+        >
+          <text class="font_2">{{item.icon || '📌'}}</text>
+          <text class="font text_6 ml-21">{{item.label}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_2 {{canNext ? 'active' : ''}}" bind:tap="onClick_1">
+    <text class="text_7">下一步</text>
+  </view>
+</view>

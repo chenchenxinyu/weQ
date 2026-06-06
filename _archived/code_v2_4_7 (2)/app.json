@@ -1,0 +1,51 @@
+{
+  "pages": [
+    
+    "pages/home/home",
+    "pages/seventispace/seventispace",
+    "pages/sign/sign",
+    "pages/q1/q1",
+    "pages/q2/q2",
+    "pages/q3/q3",
+    "pages/q4/q4",
+    "pages/q6/q6",
+    "pages/q5/q5",
+    "pages/q8/q8",
+    "pages/q9/q9",
+    "pages/q10/q10",
+    "pages/q7/q7",
+    "pages/q11/q11",
+    "pages/q12/q12",
+    "pages/q13/q13",
+    "pages/q14/q14",
+    "pages/tag_guide/tag_guide",
+
+    "pages/f1/f1",
+    "pages/f1_1/f1_1",
+    "pages/f2/f2",
+    "pages/f3/f3",
+    "pages/f4/f4",
+    "pages/messages/messages",
+    "pages/mall/mall",
+    "pages/rules/rules",
+    "pages/me/me",
+    "pages/m1/m1",
+    "pages/m2/m2",
+    "pages/m3/m3",
+    "pages/m4/m4",
+    "pages/m5/m5"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#f7f6f2",
+    "navigationBarTitleText": "七钛空间",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f7f6f2"
+  },
+  "usingComponents": {
+    "tabbar": "/components/tabbar/tabbar"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

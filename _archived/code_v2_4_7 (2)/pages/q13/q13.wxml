@@ -1,0 +1,43 @@
+<view class="codefun_-flex-col page">
+  <view class="scroll-container">
+    <view class="divider"></view>
+    <view class="codefun_-flex-col group">
+      <view class="codefun_-flex-col">
+        <view class="codefun_-flex-row codefun_-justify-between codefun_-items-center group_2">
+          <view class="codefun_-flex-row codefun_-items-center">
+            <image class="codefun_-shrink-0 image" src="/image/14bf0c32a35c0d310d53aaa92ef2febe.png" />
+            <text class="font text codefun_-ml-6" bind:tap="onClick">返回</text>
+          </view>
+          <text class="font text_2">13 / 14</text>
+        </view>
+        <view class="codefun_-flex-row divider_2">
+          <view class="section"></view><view class="section ml-5"></view><view class="section ml-5"></view>
+          <view class="section ml-5"></view><view class="section ml-5"></view><view class="section ml-5"></view>
+          <view class="section ml-5"></view><view class="section ml-5"></view><view class="section ml-5"></view>
+          <view class="section ml-5"></view><view class="section ml-5"></view><view class="section ml-5"></view>
+          <view class="section ml-5"></view><view class="section_2 view ml-5"></view>
+        </view>
+      </view>
+      <view class="codefun_-flex-col codefun_-items-start group_3">
+        <text class="text_3">关于你</text>
+        <text class="text_4 codefun_-mt-20">你觉得自己身上，最珍贵 / 最让你骄傲的一个品质是什么？</text>
+        <text class="font text_5 codefun_-mt-20">用一两句话描述即可</text>
+      </view>
+      <view class="codefun_-flex-col codefun_-justify-start codefun_-items-start text-wrapper">
+        <textarea
+          class="textarea"
+          placeholder="比如：永远保持好奇心、善于倾听、坚韧不拔..."
+          value="{{inputValue}}"
+          bindinput="onInput"
+          maxlength="200"
+          auto-height
+          show-confirm-bar="{{false}}"
+        ></textarea>
+        <text class="char-count">{{inputValue.length}}/200</text>
+      </view>
+    </view>
+  </view>
+  <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_2 {{canNext ? 'active' : ''}}" bind:tap="onClick_1">
+    <text class="text_7">下一步</text>
+  </view>
+</view>

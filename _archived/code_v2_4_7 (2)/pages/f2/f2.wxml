@@ -1,0 +1,118 @@
+<view class="page">
+  <view class="scroll-container">
+    <view class="header">
+      <view class="header-left" bindtap="onClickBack">
+        <image class="back-icon" src="/image/06eb08024b1cafdaa956fa582a71d6be.png" />
+        <text class="back-text">返回</text>
+      </view>
+      <text class="header-title">实习匹配</text>
+      <view class="header-right"></view>
+    </view>
+
+    <view class="content">
+      <view class="intro-card">
+        <view class="intro-icon">🎒</view>
+        <text class="intro-title">标签匹配，无需主动投递</text>
+        <text class="intro-desc">补充你的信息和偏好，七钛空间将根据你的标签为你推送合适的实习机会。我们帮你找到匹配的窗口。</text>
+      </view>
+
+      <!-- 未满足门槛：引导完善标签 -->
+      <view wx:if="{{!tagsQualified}}" class="guide-card">
+        <view class="guide-icon">🧭</view>
+        <text class="guide-title">先了解自己，再找实习</text>
+        <text class="guide-desc">实习匹配需要你对"喜爱"或"擅长"至少有一项有较清晰的认知。点击下方按钮，花几分钟完善你的自我认知标签。</text>
+        <view class="guide-btn" bindtap="goToTagGuide">
+          <text>去完善标签</text>
+        </view>
+        <view class="guide-hint">
+          <text class="hint-icon">💡</text>
+          <text class="hint-text">"非常清晰"或"知道大体方向"即满足门槛</text>
+        </view>
+      </view>
+
+      <!-- 满足门槛：显示实习内容 -->
+      <block wx:if="{{tagsQualified}}">
+        <view class="step-title">第一步：补充你的实习偏好</view>
+
+        <view class="link-card">
+          <view class="link-top-title">
+            <view class="title-line title-line-left"></view>
+            <text class="title-text">七钛空间实习信息补充表</text>
+            <view class="title-line title-line-right"></view>
+          </view>
+
+          <view class="link-desc">点击下方按钮复制链接，用手机浏览器或飞书打开填写</view>
+
+          <view class="copy-link-btn" bindtap="onCopyInternLink">
+            <text class="copy-icon">📋</text>
+            <text>复制链接</text>
+          </view>
+
+          <text class="link-card-desc">填写完后，七钛团队将根据你的标签主动为你匹配合适的机会</text>
+
+          <view class="tag-list">
+            <view class="tag-item">行业偏好</view>
+            <view class="tag-item">城市</view>
+            <view class="tag-item">时间安排</view>
+            <view class="tag-item">职能方向</view>
+            <view class="tag-item">薪资预期</view>
+            <view class="tag-item">技能标签</view>
+          </view>
+        </view>
+
+        <view class="section-title">实习精酿 · 竞争力速成</view>
+
+        <view class="tip-list">
+          <view class="tip-card">
+            <view class="tip-header">
+              <text class="tip-icon">🎯</text>
+              <text class="tip-title">精准定位，不求数量</text>
+            </view>
+            <text class="tip-text">投递50份简历不如认真研究5份岗位。了解公司的业务逻辑、组织架构，在简历中精准回应 JD 里的核心关键词。</text>
+          </view>
+
+          <view class="tip-card">
+            <view class="tip-header">
+              <text class="tip-icon">🧠</text>
+              <text class="tip-title">把经历翻译成价值</text>
+            </view>
+            <text class="tip-text">没有实习经历不代表没有竞争力。社团、课题、项目、自学——关键是提炼"你做了什么，带来了什么结果"。用数字说话。</text>
+          </view>
+
+          <view class="tip-card">
+            <view class="tip-header">
+              <text class="tip-icon">👁️</text>
+              <text class="tip-title">信息差才是竞争力</text>
+            </view>
+            <text class="tip-text">大多数好机会不在招聘平台上。内部推荐、校友网络、行业社群……主动建立连接，你会接触到别人看不到的窗口。</text>
+          </view>
+
+          <view class="tip-card">
+            <view class="tip-header">
+              <text class="tip-icon">⚡</text>
+              <text class="tip-title">面试本质是双向筛选</text>
+            </view>
+            <text class="tip-text">准备3-5个反问问题，表现出你对这个职位有独立思考。公司评估你，你也在评估公司是否适合你的阶段。</text>
+          </view>
+
+          <view class="tip-card">
+            <view class="tip-header">
+              <text class="tip-icon">🌱</text>
+              <text class="tip-title">短期实习也要留下痕迹</text>
+            </view>
+            <text class="tip-text">每段实习结束前，整理一份自己的"成果清单"：做了什么、学了什么、有什么遗憾。这是下一次面试最真实的素材。</text>
+          </view>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <tabbar
+    currentTab="{{currentTab}}"
+    showPopup="{{showPopup}}"
+    currentDate="{{currentDate}}"
+    bind:switchTab="switchTab"
+    bind:showPopup="showPopup"
+    bind:hidePopup="hidePopup"
+  />
+</view>

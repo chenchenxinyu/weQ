@@ -1,0 +1,44 @@
+<view class="page">
+  <view class="header">
+    <view class="back-btn" bindtap="onBack">
+      <image class="back-icon" src="/image/06eb08024b1cafdaa956fa582a71d6be.png" />
+      <text>返回</text>
+    </view>
+    <text class="title">消息中心</text>
+    <view wx:if="{{unreadCount > 0}}" class="mark-all" bindtap="markAllRead">
+      <text class="mark-all-text">全部已读</text>
+    </view>
+    <view wx:else class="header-placeholder"></view>
+  </view>
+
+  <scroll-view scroll-y class="content" bindscrolltolower="loadMore">
+    <view wx:if="{{messages.length === 0 && !loading}}" class="empty">
+      <text class="empty-icon">🔔</text>
+      <text class="empty-text">暂无消息</text>
+      <text class="empty-desc">你收到的回复和通知将显示在这里</text>
+    </view>
+
+    <view wx:else class="message-list">
+      <view class="message-item {{!item.is_read ? 'unread' : ''}}" wx:for="{{messages}}" wx:key="message_id" bindtap="onReadMessage" data-id="{{item.message_id}}">
+        <view class="message-left">
+          <view class="message-icon {{item.message_type}}">
+            <text>{{item.type_icon}}</text>
+          </view>
+          <view class="message-info">
+            <text class="message-title">{{item.subject}}</text>
+            <text class="message-content">{{item.content}}</text>
+            <text class="message-time">{{item.created_at}}</text>
+          </view>
+        </view>
+        <view wx:if="{{!item.is_read}}" class="unread-dot"></view>
+      </view>
+    </view>
+
+    <view wx:if="{{loading}}" class="loading-more">
+      <text>加载中...</text>
+    </view>
+    <view wx:if="{{!hasMore && messages.length > 0}}" class="no-more">
+      <text>没有更多了</text>
+    </view>
+  </scroll-view>
+</view>

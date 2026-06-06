@@ -1,0 +1,57 @@
+<view class="page">
+  <view class="header">
+    <view class="back-btn" bindtap="onBack">
+      <image class="back-icon" src="/image/06eb08024b1cafdaa956fa582a71d6be.png" />
+      <text>返回</text>
+    </view>
+    <text class="title">积分商城</text>
+    <view class="points-badge">
+      <text class="points">{{points}}</text>
+      <text class="unit">积分</text>
+    </view>
+  </view>
+
+  <scroll-view scroll-y class="content">
+    <view class="banner">
+      <text class="banner-text">🎁 用积分兑换精美礼品</text>
+    </view>
+
+    <view class="section-title">热门商品</view>
+    <view class="product-list">
+      <view class="product-item" wx:for="{{products}}" wx:key="id">
+        <view class="product-icon">{{item.icon}}</view>
+        <view class="product-info">
+          <text class="product-name">{{item.name}}</text>
+          <text class="product-desc">{{item.desc}}</text>
+        </view>
+        <view class="product-right">
+          <text class="product-points">{{item.points}}积分</text>
+          <view class="exchange-btn {{points >= item.points ? 'active' : 'disabled'}}" bindtap="onExchange" data-id="{{item.id}}" data-name="{{item.name}}" data-points="{{item.points}}">
+            立即兑换
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <view class="section-title mt-20">我的兑换记录</view>
+    <view class="records-list">
+      <view wx:if="{{orders.length === 0}}" class="empty">
+        <text>暂无兑换记录</text>
+      </view>
+      <view wx:else>
+        <view class="record-item" wx:for="{{orders}}" wx:key="id">
+          <view class="record-left">
+            <text class="record-name">{{item.product_name}}</text>
+            <text class="record-time">{{item.created_at}}</text>
+          </view>
+          <view class="record-right">
+            <text class="record-points">-{{item.points_cost}}积分</text>
+            <text class="record-status {{item.status === 'completed' ? 'completed' : ''}}">{{item.statusText}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <view class="footer-spacer"></view>
+  </scroll-view>
+</view>

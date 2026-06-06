@@ -1,0 +1,40 @@
+<view class="codefun_-flex-col page">
+  <view class="scroll-container">
+    <view class="divider"></view>
+    <view class="codefun_-flex-col group">
+      <view class="codefun_-flex-col">
+        <view class="codefun_-flex-row codefun_-justify-between codefun_-items-center group_2">
+          <view class="codefun_-flex-row codefun_-items-center">
+            <image class="codefun_-shrink-0 image" src="/image/14bf0c32a35c0d310d53aaa92ef2febe.png" />
+            <text class="font text codefun_-ml-6" bind:tap="onClick">返回</text>
+          </view>
+          <text class="font text_2">4 / 14</text>
+        </view>
+        <view class="codefun_-flex-row divider_2">
+          <view class="section"></view><view class="section ml-5"></view><view class="section ml-5"></view>
+          <view class="section ml-5"></view><view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 view ml-5"></view>
+        </view>
+      </view>
+      <view class="codefun_-flex-col codefun_-items-start group_3">
+        <text class="text_3">关于你</text>
+        <text class="text_4 codefun_-mt-20">大学入学年份</text>
+        <text class="font text_5 codefun_-mt-20">让我们更了解你所处的人生阶段</text>
+      </view>
+      <view class="codefun_-flex-col divider_2 list">
+        <view class="codefun_-flex-row" wx:for="{{yearRows}}" wx:for-index="rowIndex" wx:key="rowIndex">
+          <block wx:for="{{item}}" wx:for-item="year" wx:for-index="colIndex" wx:key="*this">
+            <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center year-item {{colIndex > 0 ? 'ml-9' : ''}} {{selectedYear === year ? 'selected' : ''}}" data-year="{{year}}" bindtap="onSelectYear">
+              <text class="font">{{year}}</text>
+            </view>
+          </block>
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_2 {{canNext ? 'active' : ''}}" bind:tap="onClick_1">
+    <text class="text_7">下一步</text>
+  </view>
+</view>

@@ -1,0 +1,34 @@
+<view class="codefun_-flex-col page">
+  <view class="scroll-container">
+    <view class="divider"></view>
+    <view class="codefun_-flex-col group">
+      <view class="codefun_-flex-col">
+        <view class="codefun_-flex-row codefun_-justify-between codefun_-items-center group_2">
+          <view class="codefun_-flex-row codefun_-items-center">
+            <image class="codefun_-shrink-0 image" src="/image/14bf0c32a35c0d310d53aaa92ef2febe.png" />
+            <text class="font text codefun_-ml-6" bind:tap="onClick">返回</text>
+          </view>
+          <text class="font text_2">2 / 14</text>
+        </view>
+        <view class="codefun_-flex-row divider_2">
+          <view class="section"></view><view class="section ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 ml-5"></view><view class="section_2 ml-5"></view>
+          <view class="section_2 ml-5"></view><view class="section_2 view ml-5"></view>
+        </view>
+      </view>
+      <view class="codefun_-flex-col codefun_-items-start group_3">
+        <text class="text_3">基本信息</text>
+        <text class="text_4 codefun_-mt-20">先告诉我们，你叫什么名字？</text>
+        <text class="font text_5 codefun_-mt-20">可以是真名，也可以是你喜欢的任何称呼</text>
+      </view>
+      <view class="codefun_-flex-col codefun_-self-stretch text-wrapper">
+        <input class="text_6" placeholder="请输入你的昵称..." value="{{inputValue}}" bindinput="onInput" />
+      </view>
+    </view>
+  </view>
+  <view class="codefun_-flex-col codefun_-justify-start codefun_-items-center text-wrapper_2 {{canNext ? 'active' : ''}}" bind:tap="onClick_1">
+    <text class="text_7">下一步</text>
+  </view>
+</view>

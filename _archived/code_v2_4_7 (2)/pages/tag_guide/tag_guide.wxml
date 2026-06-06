@@ -1,0 +1,67 @@
+<view class="page">
+  <view class="scroll-container">
+    <view class="header">
+      <view class="header-left" bindtap="onClickBack">
+        <image class="back-icon" src="/image/06eb08024b1cafdaa956fa582a71d6be.png" />
+        <text class="back-text">返回</text>
+      </view>
+      <text class="header-title">自我认知标签</text>
+      <view class="save-btn {{canSave ? 'active' : ''}}" bindtap="onSave">
+        <text>保存</text>
+      </view>
+    </view>
+
+    <view class="content">
+      <view class="intro-card">
+        <view class="intro-icon">🧭</view>
+        <text class="intro-title">了解自己，是找到方向的第一步</text>
+        <text class="intro-desc">花几分钟思考并填写，这会帮助你更好地匹配实习机会和社群资源。你可以随时回来修改。</text>
+      </view>
+
+      <!-- 喜爱 -->
+      <view class="section">
+        <view class="section-title">🔥 你了解自己喜欢什么吗？</view>
+        <view class="card">
+          <view class="level-label">清晰程度</view>
+          <view class="level-grid">
+            <view
+              class="level-item {{knowLike === item.value ? 'selected' : ''}}"
+              wx:for="{{knowLikeOptions}}"
+              wx:key="value"
+              data-value="{{item.value}}"
+              bindtap="onSelectKnowLike"
+            >
+              <text class="level-emoji">{{item.icon}}</text>
+              <text class="level-text">{{item.label}}</text>
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <!-- 擅长 -->
+      <view class="section">
+        <view class="section-title">💪 你了解自己擅长什么吗？</view>
+        <view class="card">
+          <view class="level-label">清晰程度</view>
+          <view class="level-grid">
+            <view
+              class="level-item {{knowSkill === item.value ? 'selected' : ''}}"
+              wx:for="{{knowSkillOptions}}"
+              wx:key="value"
+              data-value="{{item.value}}"
+              bindtap="onSelectKnowSkill"
+            >
+              <text class="level-emoji">{{item.icon}}</text>
+              <text class="level-text">{{item.label}}</text>
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <view class="hint-card">
+        <text class="hint-icon">💡</text>
+        <text class="hint-text">"热爱且清晰"或"喜欢但还没想清楚"即满足实习匹配门槛</text>
+      </view>
+    </view>
+  </view>
+</view>

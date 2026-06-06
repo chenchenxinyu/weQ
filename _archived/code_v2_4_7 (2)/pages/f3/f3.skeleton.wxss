@@ -1,0 +1,152 @@
+/*
+此文件为开发者工具生成，生成时间: 2026/4/10下午3:23:30
+
+在 C:\Users\ASUS\Desktop\code_v2_4_7\pages\f3\f3.wxss 中引入样式
+```
+@import "./f3.skeleton.wxss";
+```
+
+更多详细信息可以参考文档：https://developers.weixin.qq.com/miniprogram/dev/devtools/skeleton.html
+*/
+.sk-transparent {
+    color: transparent !important;
+  }
+.sk-text--3-8462-599 {
+    background-image: linear-gradient(transparent -3.8462%, #EEEEEE 0%, #EEEEEE 103.8462%, transparent 0%) !important;
+    background-size: 100% 25.0000rpx;
+    position: relative !important;
+  }
+.sk-text {
+    background-origin: content-box !important;
+    background-clip: content-box !important;
+    background-color: transparent !important;
+    color: transparent !important;
+    background-repeat: repeat-y !important;
+  }
+.sk-text-0-0000-439 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 28.8462rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-227 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 51.9231rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-673 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 30.7692rpx;
+    position: relative !important;
+  }
+.sk-text-21-4286-497 {
+    background-image: linear-gradient(transparent 21.4286%, #EEEEEE 0%, #EEEEEE 78.5714%, transparent 0%) !important;
+    background-size: 100% 40.3846rpx;
+    position: relative !important;
+  }
+.sk-text-5-0000-153 {
+    background-image: linear-gradient(transparent 5.0000%, #EEEEEE 0%, #EEEEEE 95.0000%, transparent 0%) !important;
+    background-size: 100% 19.2308rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-184 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 19.2308rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-209 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 28.8462rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-744 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 19.2308rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-693 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 21.1538rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-146 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 28.8462rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-834 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 19.2308rpx;
+    position: relative !important;
+  }
+.sk-text--2-7778-507 {
+    background-image: linear-gradient(transparent -2.7778%, #EEEEEE 0%, #EEEEEE 102.7778%, transparent 0%) !important;
+    background-size: 100% 34.6154rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-316 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 17.3077rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-971 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 26.9231rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-869 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 21.1538rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-345 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 32.6923rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-850 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 19.2308rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-758 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 32.6923rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-88 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 23.0769rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-212 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 19.2308rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-570 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 32.6923rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-221 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 23.0769rpx;
+    position: relative !important;
+  }
+.sk-text-0-0000-477 {
+    background-image: linear-gradient(transparent 0.0000%, #EEEEEE 0%, #EEEEEE 100.0000%, transparent 0%) !important;
+    background-size: 100% 19.2308rpx;
+    position: relative !important;
+  }
+.sk-image {
+    background: #EFEFEF !important;
+  }
+.sk-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: transparent;
+  }

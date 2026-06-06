@@ -1,0 +1,125 @@
+/* 积分细则页面专属样式 */
+
+.content {
+  padding: 32rpx;
+  height: calc(100vh - 140rpx);
+}
+
+.section {
+  border-radius: 20rpx;
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 24rpx;
+}
+
+.section-content {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.8;
+}
+
+.tip-item {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 12rpx;
+}
+
+.levels {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.level-item {
+  display: flex;
+  align-items: center;
+  padding: 24rpx;
+  background: #f8f9fa;
+  border-radius: 16rpx;
+  border: 2rpx solid transparent;
+}
+
+.level-item.active {
+  background: linear-gradient(135deg, #e8f7f4 0%, #d4f0ea 100%);
+  border-color: #45b5a3;
+}
+
+.level-icon {
+  font-size: 48rpx;
+  margin-right: 20rpx;
+}
+
+.level-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6rpx;
+}
+
+.level-name {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.level-require {
+  font-size: 24rpx;
+  color: #888;
+}
+
+.level-status {
+  font-size: 26rpx;
+  font-weight: 600;
+}
+
+.level-item:not(.active) .level-status {
+  color: #999;
+  font-weight: 500;
+}
+
+.rules-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.rule-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.rule-item:last-child {
+  border-bottom: none;
+}
+
+.rule-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6rpx;
+}
+
+.rule-name {
+  font-size: 28rpx;
+  font-weight: 500;
+  color: #333;
+}
+
+.rule-desc {
+  font-size: 24rpx;
+  color: #888;
+}
+
+.rule-points {
+  font-size: 30rpx;
+  font-weight: 700;
+}

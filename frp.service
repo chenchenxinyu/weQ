@@ -1,0 +1,14 @@
+[Unit]
+Description=FRP Client Service
+After=network.target
+
+[Service]
+Type=simple
+User=firebot
+ExecStart=/home/firebot/weapp/frp_0.58.1_linux_amd64/frpc -c /home/firebot/weapp/frp_0.58.1_linux_amd64/frpc.ini
+WorkingDirectory=/home/firebot/weapp/frp_0.58.1_linux_amd64
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

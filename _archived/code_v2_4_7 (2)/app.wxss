@@ -1,0 +1,247 @@
+@import "/styles/common.wxss";
+
+page {
+  width: 100vw;
+  height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans',
+    'Droid Sans', 'Helvetica Neue', 'Microsoft Yahei', sans-serif;
+}
+
+view,
+image,
+text {
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+/* 公共页面容器 */
+.page {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.scroll-container {
+  padding-bottom: 160rpx;
+}
+
+/* 公共头部 */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24rpx 32rpx;
+  background: #fff;
+  box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.05);
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  font-size: 28rpx;
+  color: #333;
+}
+
+.back-icon {
+  width: 40rpx;
+  height: 40rpx;
+  margin-right: 8rpx;
+}
+
+.title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.placeholder {
+  width: 120rpx;
+}
+
+/* 公共卡片样式 */
+.card {
+  background: #fff;
+  border-radius: 20rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0,0,0,0.04);
+}
+
+.card-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 8rpx 32rpx rgba(102, 126, 234, 0.3);
+}
+
+/* 公共列表项 */
+.list-item {
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 24rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.03);
+}
+
+/* 公共空状态 */
+.empty-state {
+  text-align: center;
+  padding: 60rpx 32rpx;
+  color: #aaa;
+  font-size: 28rpx;
+}
+
+/* 公共按钮样式 */
+.btn-primary {
+  background: #45b5a3;
+  color: #fff;
+  border-radius: 30rpx;
+  font-weight: 500;
+}
+
+.btn-disabled {
+  background: #ccc;
+  opacity: 0.6;
+}
+
+/* 公共积分颜色 */
+.text-plus {
+  color: #45b5a3;
+}
+
+.text-minus {
+  color: #e05d4a;
+}
+
+/* 公共记录项 */
+.record-item-base {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 0;
+}
+
+/* 公共间距 */
+.footer-spacer {
+  height: 100rpx;
+}
+
+.footer-spacer-sm {
+  height: 40rpx;
+}
+
+/* 公共弹窗遮罩 */
+.modal-mask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  width: 600rpx;
+  max-height: 80vh;
+}
+
+/* Flex 工具类 */
+.codefun_-flex-row {
+  display: flex;
+  flex-direction: row;
+}
+
+.codefun_-flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.codefun_-justify-start {
+  justify-content: flex-start;
+}
+
+.codefun_-justify-end {
+  justify-content: flex-end;
+}
+
+.codefun_-justify-center {
+  justify-content: center;
+}
+
+.codefun_-justify-between {
+  justify-content: space-between;
+}
+
+.codefun_-justify-around {
+  justify-content: space-around;
+}
+
+.codefun_-justify-evenly {
+  justify-content: space-evenly;
+}
+
+.codefun_-items-start {
+  align-items: flex-start;
+}
+
+.codefun_-items-end {
+  align-items: flex-end;
+}
+
+.codefun_-items-center {
+  align-items: center;
+}
+
+.codefun_-items-baseline {
+  align-items: baseline;
+}
+
+.codefun_-items-stretch {
+  align-items: stretch;
+}
+
+.codefun_-self-start {
+  align-self: flex-start;
+}
+
+.codefun_-self-end {
+  align-self: flex-end;
+}
+
+.codefun_-self-center {
+  align-self: center;
+}
+
+.codefun_-self-baseline {
+  align-self: baseline;
+}
+
+.codefun_-self-stretch {
+  align-self: stretch;
+}
+
+.codefun_-flex-1 {
+  flex: 1 1 0%;
+}
+
+.codefun_-flex-auto {
+  flex: 1 1 auto;
+}
+
+.codefun_-grow {
+  flex-grow: 1;
+}
+
+.codefun_-grow-0 {
+  flex-grow: 0;
+}
+
+.codefun_-shrink {
+  flex-shrink: 1;
+}
+
+.codefun_-shrink-0 {
+  flex-shrink: 0;
+}
+
+.codefun_-relative {
+  position: relative;
+}
